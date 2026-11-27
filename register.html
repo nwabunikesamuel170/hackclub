@@ -71,12 +71,7 @@
           class="register-visual text-white p-10 lg:p-14 flex flex-col justify-between min-h-[680px]"
         >
           <div>
-            <span
-              class="inline-flex items-center gap-2 bg-white/15 px-4 py-2 rounded-full text-sm font-semibold"
-            >
-              <i class="fas fa-bolt"></i>
-              JOIN THE MARKETPLACE
-            </span>
+            
 
             <h1 class="text-4xl lg:text-5xl font-extrabold leading-tight mt-10">
               Your next
@@ -291,19 +286,111 @@
                     class="w-full outline-none bg-transparent min-w-0"
                   />
                   <buttton
-                  type="button"
-                  class="togglePassword text-gray-400 hover:text-[#ff4500] ml-3"
-                  data-target="confirmPassword"
-                  aria-label="Show password">
-                  <i></i>
-
+                    type="button"
+                    class="togglePassword text-gray-400 hover:text-[#ff4500] ml-3"
+                    data-target="confirmPassword"
+                    aria-label="Show password"
+                  >
+                    <i class="fas fa-eye"></i>
                   </buttton>
                 </div>
               </div>
+
+              <div class="flex items-start gap-3">
+                <input
+                  type="checkbox"
+                  id="terms"
+                  required
+                  class="w-4 h-4 mt-1 accent-[#ff4500] cursor-pointer shrink-0"
+                />
+                <label
+                  for="terms"
+                  class="text-sm text-gray-500 cursor-ponter leading-relaxed"
+                  >I agree to the
+                  <a
+                    href="terms.html"
+                    class="text-[#ff4500] font-semibold hover:underline"
+                    >Terms of Service</a
+                  >
+                  and
+                  <a
+                    href="privacy.html"
+                    class="text-[#ff4500] font-semibold hover:underline"
+                    >Privacy Policy</a
+                  >.
+                </label>
+              </div>
+
+              <button
+                id="submitBtn"
+                type="submit"
+                class="register-btn w-full bg-[#ff4500] hover:bg-[#db3900] text-white font-bold py-4 rounded-xl"
+              >
+                Create account
+                <i class="fas fa-arrow-right ml-2"></i>
+              </button>
+              <p
+                id="message"
+                role="alert"
+                class="text-sm text-center hidden"
+              ></p>
             </form>
+
+            <div class="text-center mt-8">
+              <p class="text-gray-500">
+                Already have an account?
+                <a
+                  href="login.html"
+                  class="font-bold text-[#ff4500] hover:underline"
+                >
+                  Sign in
+                </a>
+              </p>
+            </div>
           </div>
         </section>
       </div>
     </main>
+
+    <script>
+      document.querySelectorAll(".togglePassword").forEach((button) => {
+        button.addEventListener("click", () => {
+          const field = document.getElementById(button.dataset.target);
+          const hidden = field.type === "password";
+
+          field.type = hidden ? "text" : "password";
+
+          button.innerHTML = hidden
+            ? '<i class="fas fa-eye-slash"></i>'
+            : '<i class="fas fa-eye"></i>';
+
+          button.setAttribute(
+            "aria-label",
+            hidden ? "Hide password" : "Show password",
+          );
+        });
+      });
+
+      const form = document.getElementById("registerForm");
+      const password = document.getElementById("password");
+      const confirmPassword = document.getElementById("confirmPassword");
+      const message = document.getElementById("message");
+
+      form.addEventlistener("submit", (event) => {
+        event.preventDefault();
+
+        message.classList.add("hidden");
+        if (password.value !== confirmPassword.value) {
+          message.textContent = "Your passwords do not match.";
+          message.className = "text-sm text-center text-red-600";
+          confirmPassword.focus();
+          return;
+        }
+
+        message.textContent =
+          "Registration form is ready. Backend connection comes next.";
+        message.className = "text-sm text-center text-green-600";
+      });
+    </script>
   </body>
 </html>

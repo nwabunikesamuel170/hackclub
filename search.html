@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Marketplace | Click-It.com</title>
+    <script src="tailwind.js"></script>
+    <link rel="stylesheet" href="icons/all.min.css" />
+    <script src="icons/all.min.js"></script>
+  </head>
+
+  <body class="bg-gray-50 text-gray-900">
+    <header
+      class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100"
+    >
+      <nav
+        class="max-w-7xl mx-auto flex items-center justify-between px-5 md:px-8 py-3"
+      >
+        <a href="index.html" class="shrink-0">
+          <img src="logo.png" alt="Click-It.com" class="h-12 md:h-14 w-auto" />
+        </a>
+        <ul
+          class="hidden md:flex itens-center gap-8 font-semibold text-gray-700"
+        >
+          <li>
+            <a href="index.html" class="hover:text-[#ff4500] transition"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a href="real-estate.html" class="hover:text-[#ff4500] transition"
+              >Real Estate</a
+            >
+          </li>
+          <li>
+            <a href="automobiles.html" class="hover:text-[#ff4500] transition"
+              >Automobiles</a
+            >
+          </li>
+          <li>
+            <a href="gadgets.html" class="hover:text-[#ff4500] transition"
+              >Gadgets</a
+            >
+          </li>
+        </ul>
+        <div class="hidden md:flex items-center gap-4">
+          <a href="login.html" class="font-semibold hover:text-[#ff4500]"
+            >Log in</a
+          >
+          <a
+            href="register.html"
+            class="bg-[#ff4500] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#db3900] transition"
+          >
+            Start Selling
+          </a>
+        </div>
+
+        <button
+          id="menuBtn"
+          class="md:hidden text-2xl p-2"
+          aria-label="Open menu"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden bg-white border-t border-gray-100"
+      >
+        <div class="flex flex-col px-6 py-5 gap-5 font-semibold">
+          <a href="index.html" class="hover:text-[#ff4500]">Home</a>
+          <a href="real-estate.html" class="hover:text-[#ff4500]"
+            >Real Estate</a
+          >
+          <a href="automobiles.html" class="hover:text-[#ff4500]"
+            >Automobiles</a
+          >
+          <a href="gadgets.html" class="hover:text-[#ff4500]">Gadgets</a>
+          <a href="login.html" class="hover:text-[#ff4500]">Log in</a>
+          <a
+            href="register.html"
+            class="bg-[#ff4500] text-white text-center py-3 rounded-xl"
+            >Start Selling</a
+          >
+        </div>
+      </div>
+    </header>
+  </body>
+</html>

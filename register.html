@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff4500" />
+    <title>Create Account | Click-It.com</title>
+
+    <script src="tailwind.js"></script>
+    <link rel="stylesheet" href="icons/all.min.css" />
+    <script src="icons/all.min.js"></script>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+      .register-visual {
+        background:
+          radial-gradient(
+            circle at 80% 20%,
+            rgba(255, 255, 255, 0.16),
+            transparent 35%
+          ),
+          linear-gradient(145deg, #ff4500, #d93600);
+      }
+
+      .input-wrap:focus-within {
+        border-color: #ff4500;
+        box-shadow: 0 0 0 3px rgda(255, 69, 0, 0.1);
+      }
+      .register-btn {
+        transition: 0.25s ease;
+      }
+      .register-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(255, 69, 0, 0.22);
+      }
+
+      @media (max-width: 767px) {
+        .register-visual {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-900 min-h-screen">
+    <header class="px-5 md:px-10 py-5">
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <a href="index.html">
+          <img src="logo.png" alt="Click-It.com" class="h-11 w-auto" />
+        </a>
+        <a
+          href="index.html"
+          class="text-sm font-semibold text-gray-600 hover:text-[#ff4500] transition"
+        >
+          <i class="fas fa-arrow-left mr-2"></i>
+          Back to home
+        </a>
+      </div>
+    </header>
+    <main class="min-h-[85vh] flex items-center justify-center px-5 py-10">
+      <div
+        class="max-w-6xl w-full grid md:grid-cols-2 rounded-3xl overflow-hidden shadow-xl border border-gray-100"
+      >
+        <section
+          class="register-visual text-white p-10 lg:p-14 flex flex-col justify-between min-h-[680px]"
+        >
+          <div>
+            <span
+              class="inline-flex items-center gap-2 bg-white/15 px-4 py-2 rounded-full text-sm font-semibold"
+            >
+              <i class="fas fa-bolt"></i>
+              JOIN THE MARKETPLACE
+            </span>
+
+            <h1 class="text-4xl lg:text-5xl font-extrabold leading-tight mt-10">
+              Your next
+              <br />
+              great deal
+              <br />
+              <span class="text-orange-200">starts here.</span>
+            </h1>
+
+            <p class="text-orange-100 text-lg leading-relaxed mt-6 max-w-md">
+              Create your Click-It account and discover a smarter way to buy,
+              sell and connect.
+            </p>
+          </div>
+
+          <div class="space-y-4 mt-12">
+            <div
+              class="bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-5 flex items-center gap-4"
+            >
+              <div
+                class="bg-white text-[#ff4500] w-12 h-12 rounded-xl flex items-center justify-center text-xl"
+              >
+                <i class="fas fa-house"></i>
+              </div>
+              <div>
+                <p class="font-bold">Real Estate</p>
+                <p class="text-orange-100 text-sm">
+                  Find properties worth discovering
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-5 flex items-center gap-4"
+            >
+              <div
+                class="bg-white text-[#ff4500] w-12 h-12 rounded-xl flex items-center justify-center text-xl"
+              >
+                <i class="fas fa-car"></i>
+              </div>
+              <div>
+                <p class="font-bold">Automobiles</p>
+                <p class="text-orange-100 text-sm">
+                  Discover your next vehicle
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-5 flex items-center gap-4"
+            >
+              <div
+                class="bg-white text-[#ff4500] w-12 h-12 rounded-xl flex items-center justify-center text-xl"
+              >
+                <i class="fas fa-mobile-screen-button"></i>
+              </div>
+              <div>
+                <p class="font-bold">Gadgets</p>
+                <p class="text-orange-100 text-sm">
+                  Explore technology and electronics
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-orange-100 text-sm mt-10">
+            © 2026 Click-It.com. All rights reserved.
+          </p>
+        </section>
+
+        <section
+          class="bg-white p-7 sm:p-12 lg:p-14 flex flex-col justify-center"
+        >
+          <div class="max-w-md w-full mx-auto">
+            <div class="mb-7">
+              <span
+                class="text-[#ff4500] font-bold text-sm uppercase tracking-widest"
+              >
+                Get started
+              </span>
+              <h2 class="text-3xl sm:text-4xl font-extrabold mt-3">
+                Create your account
+              </h2>
+              <p class="text-gray-500 mt-3">
+                Join Click-It and start exploring.
+              </p>
+            </div>
+            <form id="registerForm" class="space-y-5">
+              <div>
+                <label for="fullName" class="block text-sm font-bold mb-2">
+                  Full name
+                </label>
+                <div
+                  class="input-wrap flex items-center border border-gray-200 rounded-xl px-4 py-3 transition"
+                >
+                  <i class="fas fa-user text-gray-400 mr-3"></i>
+
+                  <input
+                    id="fullName"
+                    name="fullName"
+                    type="text"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    minlength="2"
+                    maxlength="100"
+                    required
+                    class="w-full outline-none bg-transparent min-w-0"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="email" class="block text-sm font-bold mb-2">
+                  Email address
+                </label>
+                <div
+                  class="input-wrap flex items-center border border-gray-200 rounded-xl px-4 py-3 transition"
+                >
+                  <i class="fas fa-envelope text-gray-400 mr-3"></i>
+
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    maxlength="254"
+                    required
+                    class="w-full outline-none bg-transparent min-w-0"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="phone" class="block text-sm font-bold mb-2">
+                  Phone number
+                </label>
+                <div
+                  class="input-wrap flex items-center border border-gray-200 rounded-xl px-4 py-3 transition"
+                >
+                  <i class="fas fa-phone text-gray-400 mr-3"></i>
+
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="e.g 08012345678"
+                    autocomplete="20"
+                    maxlength="20"
+                    required
+                    class="w-full outline-none bg-transparent min-w-0"
+                  />
+                </div>
+              </div>
+              <div>
+                <label for="password" class="block text-sm font-bold mb-2"
+                  >Password</label
+                >
+
+                <div
+                  class="input-wrap flex items-center border border-gray-200 rounded-xl px-4 py-3 transition"
+                >
+                  <i class="fas fa-lock text-gray-400 mr-3"></i>
+
+                  <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    placeholder="Create a password"
+                    autocomplete="new-password"
+                    minlength="8"
+                    maxlenght="128"
+                    required
+                    class="w-full outline-none bg-transparent m-w-0"
+                  />
+                  <button
+                    type="button"
+                    class="togglePassword text-gray-400 hover:text-[#ff4500] ml-3"
+                    data-target="password"
+                    aria-label="show password"
+                  >
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+                <p class="text-xs text-gray-400 mt-2">
+                  Use at least 8 characters.
+                </p>
+              </div>
+
+              <div>
+                <label
+                  for="confirmPassword"
+                  class="block text-sm font-bold mb-2"
+                >
+                  Confirm password
+                </label>
+
+                <div
+                  class="input-wrap flex items-center border border-gray-200 rounded-xl px-4 py-3 transition"
+                >
+                  <i class="fas fa-shield-alt text-gray-400 mr-3"></i>
+
+                  <input
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    type="password"
+                    placeholder="Enter your password again"
+                    autocomplete="new-password"
+                    minlength="8"
+                    maxlength="128"
+                    required
+                    class="w-full outline-none bg-transparent min-w-0"
+                  />
+                  <buttton
+                  type="button"
+                  class="togglePassword text-gray-400 hover:text-[#ff4500] ml-3"
+                  data-target="confirmPassword"
+                  aria-label="Show password">
+                  <i></i>
+
+                  </buttton>
+                </div>
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

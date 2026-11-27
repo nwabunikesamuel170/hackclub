@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Click-It.com</title>
+
+    <script src="tailwind.js"></script>
+    <link rel="stylesheet" href="icons/all.min.css" />
+    <script src="icons/all.min.js"></script>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+      .login-visual {
+        background:
+          radial-gradient(
+            circle at 80% 20%,
+            rgba(255, 255, 255, 0.16),
+            transparent 35%
+          ),
+          linear-gradient(145deg, #ff4500, #d93600);
+      }
+
+      .input-wrap:focus-within {
+        border-color: #ff4500;
+        box-shadow: 0 0 0 3px rgba(255, 69, 0, 0.1);
+      }
+      .login-btn {
+        transition: 0.25 ease;
+      }
+      .login-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(255, 69, 0, 0.22);
+      }
+      @media (max-width: 767px) {
+        .login-visual {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="px-5 md:px-10 py-5">
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <a href="index.html">
+          <img src="logo.png" alt="Click-It.com" class="h-11" w-auto />
+        </a>
+        <a
+          href="index.html"
+          class="text-sm font-semibold text-gray-600 hover:text-[#ff4500] transition"
+        >
+          <i class="fas fa-arrow-left mr-2"></i>
+          Back to home
+        </a>
+      </div>
+    </header>
+    <main class="min-h-[85vh] flex items-center justify-center px-5 py-10">
+      <div
+        class="max-w-6xl w-full grid md:grid-cols-2 rounded-3xl overflow-hidden shadow-xl border border-gary-100"
+      >
+        <section
+          class="login-visual text-white p-10 lg:p-14 flex flex-col justify-between min-h-[620px]"
+        >
+          <div>
+            <span
+              class="inline-flex items-center gap-2 bg-white/15 px-4 py-2 rounded-full text-sm font-semibold"
+            >
+              <i class="fas fa-bolt"></i>
+              YOUR MARKETPLACE
+            </span>
+            <h1 class="text-4xl lg:text-5xl font-extrabold leading-tight mt-10">
+              Welcome back.
+              <br />
+              <span class="text-orange-200">Let`s get you</span>
+              <br />
+              connected.
+            </h1>
+            <p class="text-orange-100 text-lg leading-relaxed mt-6 max-w-md">
+              Sign in to discover great deals, manage your listings and connect
+              with buyers and sellers.
+            </p>
+          </div>
+          <div class="space-y-4 mt-12">
+            <div
+              class="bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-5 flex items-center gap-4"
+            >
+              <div
+                class="bg-white text-[#ff4500] w-12 h-12 rounded-xl flex items-center justify-center text-xl"
+              >
+                <i class="fas fa-house"></i>
+              </div>
+              <div>
+                <p class="font-bold">Find ypur dream home</p>
+                <p class="text-orange-100 text-sm">
+                  Explore amazing properties
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-5 flex items-center gap-4"
+            >
+              <div
+                class="bg-white text-[#ff4500] w-12 h-12 rounded-xl flex items-center justify-center text-xl"
+              >
+                <i class="fas fa-car"></i>
+              </div>
+              <div>
+                <p class="font-bold">Discover your next ride</p>
+                <p class="text-orange-100 text-sm">Browse automobiles</p>
+              </div>
+            </div>
+            <div
+              class="bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-5 flex items-center gap-4"
+            >
+              <div
+                class="bg-white text-[#ff4500] w-12 h-12 rounded xl flex items-center justify-center text-xl"
+              >
+                <i class="fas fa-mobile-screen-button"></i>
+              </div>
+              <div>
+                <p class="font-bold">Find gadgets you love</p>
+                <p class="text-orange-100 text-sm">
+                  Shop texhnology and electronics
+                </p>
+              </div>
+            </div>
+          </div>
+          <p class="text-orange-100 text-sm mt-10">
+            @2026 Click-It.com. All rights reserved.
+          </p>
+        </section>
+
+        <section class="bg-white p-7 sm:p-12 lg:p-16 flex-col justify-center">
+          <div class="max-w-md w-full mx-auto">
+            <div class="mb-9">
+              <span
+                class="text-[#ff4500] font-bold text-sm uppercase tracking-widest"
+              >
+                Welcome back
+              </span>
+              <h2 class="text-3xl sm:text-4xl font-extrabold mt-3">
+                Sign in to your account
+              </h2>
+              <p class="text-gray-500 mt-3">
+                Enter your details below to continue.
+              </p>
+            </div>
+            <form id="loginForm" class="space-y-6">
+              <div>
+                <label for="email class=block text-sm font-bold mb-2">
+                  Email address
+                </label>
+                <div
+                  class="inpur-wrap flex items-center border border-gray-200 rounded-xl px-4 py-3 transition"
+                >
+                  <i class="fas fa-envelope text-gray-400 mr-3"></i>
+
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                    class="w-full outline-none br-transparent min-w-0"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label for="password" class="text-sm font-bold">
+                    Password
+                  </label>
+
+                  <a
+                    href="forgot-password.html"
+                    class="text-sm font-semibold text-[#ff4500] hover:underline"
+                  >
+                    Forgot password?
+                  </a>
+                </div>
+
+                <div
+                  class="input-wrap flex items-center border border-gray-200 rounded-xl px-4 py-3 transition"
+                >
+                  <i class="fas fa-lock text-gray-400 mr-3"></i>
+
+                  <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                    class="w-full outline-none bg-transparent min-w-0"
+                  />
+                  <button
+                    type="button"
+                    id="togglePassword"
+                    aria-label="Show password"
+                    class="text-gray-400 hover:text-[#ff4500] ml-3"
+                  >
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="flex items-center">
+                <input
+                  type="checkbox"
+                  id="remember"
+                  class="w-4 h-4 accent-[#ff4500] cursor-pointer"
+                />
+                <label
+                  for="remember"
+                  class="ml-3 text-sm text-gray-600 cursor-pointer"
+                >
+                  Remember me
+                </label>
+              </div>
+              <button
+                type="submit"
+                class="login-btn w-full bg-[#ff4500] hover:bg-[#db3900] text-white font-bold py-e rounded-xl"
+              >
+                Sign in <i class="fas fa-arrow-right ml-2"></i>
+              </button>
+              <p
+                id="message"
+                class="text-sm text-center text-red-600 hidden"
+              ></p>
+            </form>
+            <div class="text-center mt-9">
+              <p class="text-gray-500">
+                Don`t have an account?
+                <a
+                  href="register.html"
+                  class="font-bold text-[#ff4500] hover:underline"
+                >
+                  Create an account
+                </a>
+              </p>
+            </div>
+            <div class="flex items-center gap-4 my-8">
+              <div class="h-px bg-gray-200 flex-1"></div>
+              <span class="text-xs text-gray-400 uppercase">Click-It.com</span>
+              <div class="h-px bg-gray-200 flex-1"></div>
+            </div>
+            <p class="text-xs text-center text-gray-400 leading-relaxed">
+              By signining in, you agree to our
+              <a href="term.html" class="text-gray-600 hover:text-[#ff4500]"
+                >Terms of Services</a
+              >
+              and
+              <a href="privacy.html" class="text-gray-600 hover:text-[#ff4500]"
+                >Privacy Policy</a
+              >
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script>
+      const password = document.getElementById("password");
+      const togglePassword = document.getElementById("togglePassword");
+
+      togglePassword.addEventListener("click", () => {
+        const hidden = password.type === "password";
+
+        password.type = hidden ? "text" : "password";
+
+        togglePassword.innerHTML = hidden
+          ? '<i class="fas fa-eye-slash"></i>'
+          : '<i class="fas fa-eye"></i>';
+
+          togglePassword.setAttribute(
+            "aria-label",
+            hidden ? "Hide paassword" : "Show password"
+          );
+      });
+
+      document.getElementById("loginForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const message = document.gerElementById("message");
+
+        message.textContent = "Login is not connected yet. Account authentication will be added when we build the backend.";
+        message.ClassList.remove("hidden");
+      });
+    </script>
+  </body>
+</html>

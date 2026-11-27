@@ -208,7 +208,6 @@
           </div>
         </div>
 
-        
         <div class="relative flex justify-center items-center min-w-0">
           <div
             class="absolute bg-orange-200/50 rounded-full w-64 h-64 sm:w-96 sm:h-96 blur-3xl"
@@ -290,9 +289,182 @@
       </div>
     </section>
 
-    <section class="">
+    <section class="max-w-5xl mx-auto px-5 -mt-2 md:-mt-6 relative z-10">
+      <div
+        class="bg-white rounded-2xl shadow-xl border border-gray-100 p-4 md:p-5"
+      >
+        <form
+          action="search.html"
+          method="GET"
+          class="flex flex-col sm:flex-row gap-3"
+        >
+          <label
+            class="flex items-center gap-3 flex-1 bg-gray-50 rounded-xl px-4 py-3"
+          >
+            <i class="fas fa-search text-[#ff4500]"></i>
+            <input
+              type="search"
+              name="q"
+              placeholder="What are you looking for?"
+              class="bg-transparent outline-none w-full min-w-0"
+            />
+          </label>
 
+          <select
+            name="category"
+            class="bg-gray-50 rounded-xl px-4 py-3 outline-none text-gray-600"
+          >
+            <option value="">All categories</option>
+            <option value="real-estate">Real Estate</option>
+            <option vlaue="automobiles">Automobiles</option>
+            <option value="gadgets">Gadgets</option>
+          </select>
+          <button
+            type="submit"
+            class="bg-[#ff4500] text-white px-8 py-3 rounded-xl font-bold hover:bg-[#db3900] transition"
+          >
+            Search
+          </button>
+        </form>
+      </div>
     </section>
+    <section id="categories" class="max-w-7xl mx-auto px-5 md:px-8 py-20">
+      <div class="text-center mb-12">
+        <span
+          class="text-[#ff4500] font-bold uppercase tracking-widest text-sm"
+        >
+          Explore
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-3">
+          What are you looking for?
+        </h2>
+        <p class="text-gray-500 mt-3">
+          Discover something amazing in every Category.
+        </p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <a
+          href="real-estate.html"
+          class="category-card bg-orange-50 rounded-3xl p-7 border border-orange-100 group"
+        >
+          <div
+            class="w-14 h-14 rounded-2xl bg-white flex items-center justify-center text-[#ff4500] text-2xl shadow-sm group-hover:scale-110 transition"
+          >
+            <i class="fas fa-house"></i>
+          </div>
+          <h3 class="text-2xl font-extrabold mt-6">Real-Estate</h3>
+          <p class="text-gray-600 mt-2">
+            Discover houses, apartmants, land and properties.
+          </p>
+          <div class="mt-6 text-[#ff4500] font-bold">
+            Explore properties
+            <i
+              class="fas fa-arrow-right ml-2 group-hover:translate-x-2 inline-block transition"
+            ></i>
+          </div>
+        </a>
+        <a
+          href="automobiles.html"
+          class="category-card bg-gray-50 rounded-3xl p-7 border border-gray-100 group"
+        >
+          <div
+            class="w-14 h-14 rounded-2xl bg-white flex items-center justofy-center text-[#ff4500] text-2xl shadow-sm group-hover:scale-110 transition"
+          >
+            <i class="fas fa-car"></i>
+          </div>
+          <h3 class="text-2xl font-extrabold mt-6">Automobiles</h3>
+          <p class="text-gray-600 mt-2">
+            Find cars, vehicles and your next dream ride.
+          </p>
+          <div class="mt-6 text-[#ff4500] font-bold">
+            Explore vehicles
+            <i
+              class="fas fa-arrow-right ml-2 group-hover:translate-x-2 inline-block transition"
+            >
+            </i>
+          </div>
+        </a>
+        <a
+          href="gadgets.html"
+          class="category-card bg-orange-50 rounded-3xl p-7 border border-orange-100 group"
+        >
+          <div
+            class="w-14 h-14 rounded-2xl bg-white flex items-center justify-center text-[#ff4500] text-2xl shadow-sm group-hover:scale-110 transition"
+          >
+            <i class="fas fa-mobile-screen-button"></i>
+          </div>
+          <h3 class="text-2xl font-extrabold mt-6">Gadgets</h3>
+          <p class="text-gray-600 mt-2">
+            Explore smartphones, computers and electronics.
+          </p>
+          <div class="mt-6 text-[#ff4500] font-bold">
+            Explore gadgets
+            <i
+              class="fas fa-arrow-right ml-2 group-hover:translate-x-2 inline-block transition"
+            >
+            </i>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section id="about" class="bg-gray-950 text-white py-20 px-5">
+      <div class="max-w-4xl mx-auto text-center">
+        <span class="text-orange-400 font-bold tracking-widest text-sm">
+          WHY CLICK-IT?
+        </span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold mt-4">
+          Everything you need.<br />
+          <span class="text-[#ff4500]">Just one click away.</span>
+        </h2>
+        <p class="text-gray-400 mt-6 text-lg leading-relaxed">
+          Click-It brings buyers and sellers together, meaking it easier to
+          discover listings and connect with people offering what you need.
+        </p>
+      </div>
+    </section>
+    <footer id="contact" class="bg-white py-10 px-5">
+      <div
+        class="max-w-7xl mx-auto flex xlex-col md:flex-row items-center justify-between gap-5"
+      >
+        <img src="logo.png" alt="Click-It.com" class="h-12 w-auto" />
+        <p class="text-gray-500 text-sm text-center">
+          @ 2026 Click-It.com. All rights reserved.
+        </p>
+        <a
+          href="mailto:hello@click-it.com"
+          class="font-semibold text-[#ff4500] hover:underline"
+        >
+          Contact us</a
+        >
+      </div>
+    </footer>
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElentById("mobilemenu");
+      const menuIcon = menuBtn.querySelector("i");
 
+      menuBtn.addEventListener("click", () => {
+        const isOpen = mobileMenu.ClassList.toggle("open");
+        mobileMenu.classList.toggle("closed", !isOpen);
+
+        menuBtn.setAttribute("aria-expanded", isOpen);
+        menuBtn.setAttribute(
+          "aria-label",
+          isOpen ? "Close navigation menu" : "Open navigation menu",
+
+        );
+        menuIcon.classList.toggke("fa-bars", !isOpen);
+        menuIcon.classList.toggle("fa-times", isOpen);
+      });
+
+      document.querySelectorAll(".mobileLink").forEach((link) =>{
+        link.addEventListener("click", () =>) {
+          mobileMenu.classList.remove("open");
+          mobileMenu.classList.add("closed");
+          menuBtn.setattribute("aria-expanded", "false");
+          menuIcon.classList.add("fa-bars");
+        menuIcon.classList.remove("fa-times");        }
+      })
+    </script>
   </body>
 </html>

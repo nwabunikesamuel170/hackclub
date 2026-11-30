@@ -262,33 +262,34 @@
         </section>
       </div>
     </main>
-    <script>
-      const password = document.getElementById("password");
-      const togglePassword = document.getElementById("togglePassword");
+   <script>
+     const password = document.getElementById("password");
+    const togglePassword = document.getElementById("togglePassword");
 
-      togglePassword.addEventListener("click", () => {
-        const hidden = password.type === "password";
+    togglePassword.addEventListener("click", () => {
+      const hidden = password.type === "password";
 
-        password.type = hidden ? "text" : "password";
+      password.type = hidden ? "text" : "password";
 
-        togglePassword.innerHTML = hidden
-          ? '<i class="fas fa-eye-slash"></i>'
-          : '<i class="fas fa-eye"></i>';
+      togglePassword.innerHTML = hidden
+        ? '<i class="fas fa-eye-slash"></i>'
+        : '<i class="fas fa-eye"></i>';
 
-          togglePassword.setAttribute(
-            "aria-label",
-            hidden ? "Hide paassword" : "Show password"
-          );
-      });
+      togglePassword.setAttribute(
+        "aria-label",
+        hidden ? "Hide password" : "Show password"
+      );
+    });
 
-      document.getElementById("loginForm").addEventListener("submit", (e) => {
-        e.preventDefault();
+    // FRONTEND-ONLY FORM PLACEHOLDER
+    document.getElementById("loginForm").addEventListener("submit", (e) => {
+      e.preventDefault();
 
-        const message = document.gerElementById("message");
+      const message = document.getElementById("message");
 
-        message.textContent = "Login is not connected yet. Account authentication will be added when we build the backend.";
-        message.ClassList.remove("hidden");
-      });
-    </script>
+      message.textContent = "Login is not connected yet. Account authentication will be added when we build the backend.";
+      message.classList.remove("hidden");
+    });
+   </script>
   </body>
 </html>

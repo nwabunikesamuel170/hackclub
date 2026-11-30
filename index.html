@@ -14,13 +14,15 @@
       html {
         scroll-behavior: smooth;
       }
+
       body {
         margin: 0;
         overflow-x: hidden;
       }
+
       .hero-gradient {
         background:
-          radial-gradient(circle at 85% 40%, #fff0e9 0% transparent 40%),
+          radial-gradient(circle at 85% 40%, #fff0e9 0%, transparent 40%),
           linear-gradient(120deg, #fff 45%, #fff8f4 100%);
       }
 
@@ -32,8 +34,9 @@
 
       .category-card:hover {
         transform: translateY(-8px);
-        box-shadow: 0 18px 35px rgba(0, 0, 0, 0.9);
+        box-shadow: 0 18px 35px rgba(0, 0, 0, 0.09);
       }
+
       .float {
         animation: floating 4s ease-in-out infinite;
       }
@@ -54,14 +57,17 @@
           opacity 0.3s ease;
         overflow: hidden;
       }
+
       .menu.closed {
         max-height: 0;
         opacity: 0;
       }
+
       .menu.open {
         max-height: 300px;
         opacity: 1;
       }
+
       @media (prefers-reduced-motion: reduce) {
         *,
         *::before,
@@ -73,7 +79,9 @@
       }
     </style>
   </head>
-  <body class="bg-white text-gray-gray-900">
+
+  <body class="bg-white text-gray-900">
+    
     <header
       class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100"
     >
@@ -84,6 +92,7 @@
           <img src="logo.png" alt="Click-It.com" class="h-12 md:h-14 w-auto" />
         </a>
 
+        
         <ul
           class="hidden md:flex items-center gap-9 font-semibold text-gray-700"
         >
@@ -102,31 +111,36 @@
             >
           </li>
         </ul>
+
         <div class="hidden md:flex items-center gap-3">
           <a
             href="login.html"
             class="font-semibold hover:text-[#ff4500] transition"
-            >Login in</a
+            >Log in</a
           >
           <a
             href="register.html"
             class="bg-[#ff4500] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#db3900] hover:scale-105 transition"
-            >Start Selling</a
           >
+            Start Selling
+          </a>
         </div>
 
+        
         <button
           id="menuBtn"
           aria-label="Open navigation menu"
           aria-expanded="false"
-          aria-controls="mobieMenu"
+          aria-controls="mobileMenu"
           class="md:hidden text-2xl text-gray-800 p-2"
         >
           <i class="fas fa-bars"></i>
         </button>
       </nav>
+
+      
       <div
-        id="mobilemenu"
+        id="mobileMenu"
         class="menu closed md:hidden bg-white border-t border-gray-100"
       >
         <div class="flex flex-col px-6 py-4 gap-5 font-semibold">
@@ -140,18 +154,23 @@
             >Log in</a
           >
           <a
-            href="registration.html"
-            class="bg-[#ff4500] text-white text-center py-3 rouded-xl"
-            >Start Selling</a
+            href="register.html"
+            class="bg-[#ff4500] text-white text-center py-3 rounded-xl"
           >
+            Start Selling
+          </a>
         </div>
       </div>
     </header>
-    <section class="hero-gradient">
+
+    
+    <section>
       <div
         class="max-w-7xl mx-auto px-5 md:px-8 py-16 md:py-24 grid md:grid-cols-2 items-center gap-12"
       >
         <div class="text-center md:text-left">
+          
+
           <h1
             class="text-4xl sm:text-5xl lg:text-7xl font-extrabold leading-tight tracking-tight mb-6"
           >
@@ -201,6 +220,7 @@
           </div>
         </div>
 
+        
         <div class="relative flex justify-center items-center min-w-0">
           <div
             class="absolute bg-orange-200/50 rounded-full w-64 h-64 sm:w-96 sm:h-96 blur-3xl"
@@ -282,6 +302,7 @@
       </div>
     </section>
 
+    
     <section class="max-w-5xl mx-auto px-5 -mt-2 md:-mt-6 relative z-10">
       <div
         class="bg-white rounded-2xl shadow-xl border border-gray-100 p-4 md:p-5"
@@ -309,9 +330,10 @@
           >
             <option value="">All categories</option>
             <option value="real-estate">Real Estate</option>
-            <option vlaue="automobiles">Automobiles</option>
+            <option value="automobiles">Automobiles</option>
             <option value="gadgets">Gadgets</option>
           </select>
+
           <button
             type="submit"
             class="bg-[#ff4500] text-white px-8 py-3 rounded-xl font-bold hover:bg-[#db3900] transition"
@@ -321,16 +343,19 @@
         </form>
       </div>
     </section>
+
+    
     <section id="categories" class="max-w-7xl mx-auto px-5 md:px-8 py-20">
       <div class="text-center mb-12">
-        
+       
         <h2 class="text-3xl sm:text-4xl font-extrabold mt-3">
           What are you looking for?
         </h2>
         <p class="text-gray-500 mt-3">
-          Discover something amazing in every Category.
+          Discover something amazing in every category.
         </p>
       </div>
+
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <a
           href="real-estate.html"
@@ -341,9 +366,9 @@
           >
             <i class="fas fa-house"></i>
           </div>
-          <h3 class="text-2xl font-extrabold mt-6">Real-Estate</h3>
+          <h3 class="text-2xl font-extrabold mt-6">Real Estate</h3>
           <p class="text-gray-600 mt-2">
-            Discover houses, apartmants, land and properties.
+            Discover houses, apartments, land and properties.
           </p>
           <div class="mt-6 text-[#ff4500] font-bold">
             Explore properties
@@ -352,12 +377,13 @@
             ></i>
           </div>
         </a>
+
         <a
           href="automobiles.html"
           class="category-card bg-gray-50 rounded-3xl p-7 border border-gray-100 group"
         >
           <div
-            class="w-14 h-14 rounded-2xl bg-white flex items-center justofy-center text-[#ff4500] text-2xl shadow-sm group-hover:scale-110 transition"
+            class="w-14 h-14 rounded-2xl bg-white flex items-center justify-center text-[#ff4500] text-2xl shadow-sm group-hover:scale-110 transition"
           >
             <i class="fas fa-car"></i>
           </div>
@@ -369,10 +395,10 @@
             Explore vehicles
             <i
               class="fas fa-arrow-right ml-2 group-hover:translate-x-2 inline-block transition"
-            >
-            </i>
+            ></i>
           </div>
         </a>
+
         <a
           href="gadgets.html"
           class="category-card bg-orange-50 rounded-3xl p-7 border border-orange-100 group"
@@ -390,68 +416,75 @@
             Explore gadgets
             <i
               class="fas fa-arrow-right ml-2 group-hover:translate-x-2 inline-block transition"
-            >
-            </i>
+            ></i>
           </div>
         </a>
       </div>
     </section>
+
+    
     <section id="about" class="bg-gray-950 text-white py-20 px-5">
       <div class="max-w-4xl mx-auto text-center">
-       
+        <span class="text-orange-400 font-bold tracking-widest text-sm"
+          >WHY CLICK-IT?</span
+        >
         <h2 class="text-3xl sm:text-5xl font-extrabold mt-4">
           Everything you need.<br />
           <span class="text-[#ff4500]">Just one click away.</span>
         </h2>
         <p class="text-gray-400 mt-6 text-lg leading-relaxed">
-          Click-It brings buyers and sellers together, meaking it easier to
+          Click-It brings buyers and sellers together, making it easier to
           discover listings and connect with people offering what you need.
         </p>
       </div>
     </section>
+
+    
     <footer id="contact" class="bg-white py-10 px-5">
       <div
-        class="max-w-7xl mx-auto flex xlex-col md:flex-row items-center justify-between gap-5"
+        class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-5"
       >
         <img src="logo.png" alt="Click-It.com" class="h-12 w-auto" />
         <p class="text-gray-500 text-sm text-center">
-          @ 2026 Click-It.com. All rights reserved.
+          © 2026 Click-It.com. All rights reserved.
         </p>
         <a
           href="mailto:hello@click-it.com"
           class="font-semibold text-[#ff4500] hover:underline"
         >
-          Contact us</a
-        >
+          Contact us
+        </a>
       </div>
     </footer>
+
     <script>
       const menuBtn = document.getElementById("menuBtn");
-      const mobileMenu = document.getElentById("mobilemenu");
+      const mobileMenu = document.getElementById("mobileMenu");
       const menuIcon = menuBtn.querySelector("i");
 
       menuBtn.addEventListener("click", () => {
-        const isOpen = mobileMenu.ClassList.toggle("open");
+        const isOpen = mobileMenu.classList.toggle("open");
         mobileMenu.classList.toggle("closed", !isOpen);
 
         menuBtn.setAttribute("aria-expanded", isOpen);
         menuBtn.setAttribute(
           "aria-label",
           isOpen ? "Close navigation menu" : "Open navigation menu",
-
         );
-        menuIcon.classList.toggke("fa-bars", !isOpen);
+
+        menuIcon.classList.toggle("fa-bars", !isOpen);
         menuIcon.classList.toggle("fa-times", isOpen);
       });
 
-      document.querySelectorAll(".mobileLink").forEach((link) =>{
-        link.addEventListener("click", () =>) {
+      document.querySelectorAll(".mobileLink").forEach((link) => {
+        link.addEventListener("click", () => {
           mobileMenu.classList.remove("open");
           mobileMenu.classList.add("closed");
-          menuBtn.setattribute("aria-expanded", "false");
+          menuBtn.setAttribute("aria-expanded", "false");
           menuIcon.classList.add("fa-bars");
-        menuIcon.classList.remove("fa-times");        }
-      })
+          menuIcon.classList.remove("fa-times");
+        });
+      });
     </script>
   </body>
 </html>

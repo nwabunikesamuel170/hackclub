@@ -324,8 +324,122 @@
           </div>
         </aside>
 
-        
+        <section class="min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+            <div>
+              <h2 class="text-xl md:text-2xl font-extrabold">
+                Marketplace listings
+              </h2>
+              <p id="resultCount" class="text-gray-500 text-sm mt-1">
+                Loading listings...
+              </p>
+            </div>
+            <div class="flex items-center gap-2 w-full sm:w-auto">
+              <button
+                id="openFilters"
+                class="lg:hidden flex-1 sm:flex-none border border-gray-200 bg-white rounded-xl px-4 py-3 text-sm font-semibold"
+              >
+                <i class="fas fa-sliders-h text-[#ff4500] mr-2"></i>
+                Filters
+              </button>
+
+              <select
+                id="sorSelect"
+                class="flex-1 sm:flex-none bg-white border-gray-200 rounded-xl px-3 py-3 text-sm outline-none"
+              >
+                <option value="newest">Newest first</option>
+                <option value="low">Price: Low to high</option>
+                <option value="high">Price: High to low</option>
+              </select>
+            </div>
+          </div>
+
+          <div
+            id="listingGrid"
+            class="grid grid-cols-2 xl:grid-cols-3 gap-3 sm:gap-5"
+          ></div>
+
+          <div
+            id="emptyState"
+            class="hidden bg-white border border-gray-100 rounded-2xl text-center py-6 px-5 mt-5"
+          >
+            <div
+              class="w-16 h-16 mx-auto rounded-full bg-orange-50 flex items-center justify-center text-[#ff4500] text-2xl mb-5"
+            >
+              <i class="fas fa-search"></i>
+            </div>
+            <h3 class="font-extrabold text-xl">No listings founded</h3>
+            <p class="text-gray-500 text-sm mt-2">
+              Try changing your search or removing some filters.
+            </p>
+            <button
+              id="emptyClear"
+              class="mt-5 bg-[#ff4500] text-white px-6 py-3 rounded-xl text-sm font-bold"
+            >
+              Clear filters
+            </button>
+          </div>
+        </section>
       </div>
     </main>
+
+    <div id="filterOverlay" class="hidden fixed inset-0 z-[100] bg-black/50">
+      <div
+        class="absolute right-0 top-0 h-full w-[88%] max-w-sm bg-white overflow-y-auto p-5"
+      >
+        <div
+          clas="flex items-center justify-between pb-5 border-b border-gray-100"
+        >
+          <h2 class="font-extrabold text-lg">Filters</h2>
+          <button
+            id="closeFilters"
+            class="w-9 h-9 rounded-full bg-gray-100 text-gray-700"
+          >
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <div class="py-5 border border-gray-100">
+          <h3 class="font-bold text-sm mb-4">Condition</h3>
+          <div class="space-y-3">
+            <label class="flex items-center gap-3 text-sm text-gray-600">
+              <input
+                type="checkbox"
+                name="mobileCondition"
+                value="Brand New"
+                class="accent-[#ff4500] w-4 h-4"
+              />
+              Brand New
+            </label>
+            <label class="flex items-center gap-3 text-sm text-gray-600">
+              <input
+                type="checkbox"
+                name="moblieCondition"
+                value="Used"
+                class="accent-[#ff4500] w-4 h-4"
+              />
+              Used
+            </label>
+          </div>
+        </div>
+
+        <div class="py-5 border border-gray-100">
+          <h3 class="font-bold text-sm mb-4">Location</h3>
+          <div class="space-y-3">
+            <label class="flex items-center gap-3 text-sm text-gray-600">
+              <input type="checkbox" name="mobileArea" value="Lagos" class="accent-[#ff4500] w-4 h-4"/> Lagos
+            </label>
+            <label class="flex items-center gap-3 text-sm text-gray-600">
+              <input type="checkbox" name="mobileArea" value="Abuja" class="accent-[#ff4500] w-4 h-4"/> Abuja
+            </label>
+            <label class="flex items-center gap-3 text-sm text-gray-600">
+              <input type="checkbox" name="mobileArea" value="Port Hacourt" class="accent-[#ff4500] w-4 h-4"/> Port Hacourt
+            </label>
+            
+          </div>
+
+        </div>
+      </div>
+    </div>
   </body>
 </html>

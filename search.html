@@ -1,138 +1,100 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff4500" />
     <title>Explore Marketplace | Click-It.com</title>
+
     <script src="tailwind.js"></script>
     <link rel="stylesheet" href="icons/all.min.css" />
     <script src="icons/all.min.js"></script>
   </head>
 
   <body class="bg-gray-50 text-gray-900">
-    <header
-      class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100"
-    >
-      <nav
-        class="max-w-7xl mx-auto flex items-center justify-between px-5 md:px-8 py-3"
-      >
+
+    <!-- NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100">
+      <nav class="max-w-7xl mx-auto flex items-center justify-between px-5 md:px-8 py-3">
+
         <a href="index.html" class="shrink-0">
           <img src="logo.png" alt="Click-It.com" class="h-12 md:h-14 w-auto" />
         </a>
-        <ul
-          class="hidden md:flex itens-center gap-8 font-semibold text-gray-700"
-        >
-          <li>
-            <a href="index.html" class="hover:text-[#ff4500] transition"
-              >Home</a
-            >
-          </li>
-          <li>
-            <a href="real-estate.html" class="hover:text-[#ff4500] transition"
-              >Real Estate</a
-            >
-          </li>
-          <li>
-            <a href="automobiles.html" class="hover:text-[#ff4500] transition"
-              >Automobiles</a
-            >
-          </li>
-          <li>
-            <a href="gadgets.html" class="hover:text-[#ff4500] transition"
-              >Gadgets</a
-            >
-          </li>
+
+        <ul class="hidden md:flex items-center gap-8 font-semibold text-gray-700">
+          <li><a href="index.html" class="hover:text-[#ff4500] transition">Home</a></li>
+          <li><a href="real-estate.html" class="hover:text-[#ff4500] transition">Real Estate</a></li>
+          <li><a href="automobiles.html" class="hover:text-[#ff4500] transition">Automobiles</a></li>
+          <li><a href="gadgets.html" class="hover:text-[#ff4500] transition">Gadgets</a></li>
         </ul>
+
         <div class="hidden md:flex items-center gap-4">
-          <a href="login.html" class="font-semibold hover:text-[#ff4500]"
-            >Log in</a
-          >
-          <a
-            href="register.html"
-            class="bg-[#ff4500] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#db3900] transition"
-          >
+          <a href="login.html" class="font-semibold hover:text-[#ff4500]">Log in</a>
+          <a href="register.html" class="bg-[#ff4500] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#db3900] transition">
             Start Selling
           </a>
         </div>
 
-        <button
-          id="menuBtn"
-          class="md:hidden text-2xl p-2"
-          aria-label="Open menu"
-        >
+        <button id="menuBtn" class="md:hidden text-2xl p-2" aria-label="Open menu">
           <i class="fas fa-bars"></i>
         </button>
       </nav>
-      <div
-        id="mobileMenu"
-        class="hidden md:hidden bg-white border-t border-gray-100"
-      >
+
+      <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-100">
         <div class="flex flex-col px-6 py-5 gap-5 font-semibold">
           <a href="index.html" class="hover:text-[#ff4500]">Home</a>
-          <a href="real-estate.html" class="hover:text-[#ff4500]"
-            >Real Estate</a
-          >
-          <a href="automobiles.html" class="hover:text-[#ff4500]"
-            >Automobiles</a
-          >
+          <a href="real-estate.html" class="hover:text-[#ff4500]">Real Estate</a>
+          <a href="automobiles.html" class="hover:text-[#ff4500]">Automobiles</a>
           <a href="gadgets.html" class="hover:text-[#ff4500]">Gadgets</a>
           <a href="login.html" class="hover:text-[#ff4500]">Log in</a>
-          <a
-            href="register.html"
-            class="bg-[#ff4500] text-white text-center py-3 rounded-xl"
-            >Start Selling</a
-          >
+          <a href="register.html" class="bg-[#ff4500] text-white text-center py-3 rounded-xl">Start Selling</a>
         </div>
       </div>
     </header>
-    <section class="bg-white baorder border-gray-100">
+
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="bg-white border-b border-gray-100">
       <div class="max-w-7xl mx-auto px-5 md:px-8 py-10 md:py-14">
+
         <div class="max-w-2xl">
-          <h1
-            class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight"
-          >
-            Find what you`re<span class="text-[#ff4500]">looking for.</span>
+          
+
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight">
+            Find what you're <span class="text-[#ff4500]">looking for.</span>
           </h1>
+
           <p class="text-gray-500 mt-4 leading-relaxed">
-            Browse properties, automobiles and gadgets. Your next great find is
-            justa click away.
+            Browse properties, automobiles and gadgets. Your next great find is just a click away.
           </p>
         </div>
-        <form
-          id="searchForm"
-          class="mt-8 grid grid-cols-1 md:grid-cols-12 gap-3"
-        >
-          <div
-            class="md:col-span-5 flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-4 focus-within:border-[#ff4500]"
-          >
-            <i class="fa fas-search text-[#ff4500]"></i>
+
+        <!-- SEARCH FORM -->
+        <form id="searchForm" class="mt-8 grid grid-cols-1 md:grid-cols-12 gap-3">
+
+          <div class="md:col-span-5 flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-4 focus-within:border-[#ff4500]">
+            <i class="fas fa-search text-[#ff4500]"></i>
             <input
               type="search"
-              id="sesarchInput"
+              id="searchInput"
               name="q"
-              placeholder="Search for anything......"
+              placeholder="Search for anything..."
               class="w-full py-4 bg-transparent outline-none text-sm min-w-0"
             />
           </div>
 
-          <div
-            class="md:col-span-3 flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-4"
-          >
+          <div class="md:col-span-3 flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-4">
             <i class="fas fa-layer-group text-[#ff4500]"></i>
-            <select
-              id="categorySelect"
-              name="category"
-              class="w-full py-4 bg-transparent outline-none text-sm"
-            >
+            <select id="categorySelect" name="category" class="w-full py-4 bg-transparent outline-none text-sm">
               <option value="all">All categories</option>
               <option value="real-estate">Real Estate</option>
               <option value="automobiles">Automobiles</option>
               <option value="gadgets">Gadgets</option>
             </select>
           </div>
-          <div
-            class="md:col-span-2 flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-4"
-          >
+
+          <div class="md:col-span-2 flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-4">
             <i class="fas fa-map-marker-alt text-[#ff4500]"></i>
             <input
               type="text"
@@ -141,415 +103,297 @@
               class="w-full py-4 bg-transparent outline-none text-sm min-w-0"
             />
           </div>
-          <button
-            type="submit"
-            class="md:col-span-2 bg-[#ff4500] text-white rounded-xl font-bold py-4 hover:bg-[#db3900] transition"
-          >
-            Search<i class="fas fa-arrow-right ml-2"></i>
+
+          <button type="submit" class="md:col-span-2 bg-[#ff4500] text-white rounded-xl font-bold py-4 hover:bg-[#db3900] transition">
+            Search <i class="fas fa-arrow-right ml-2"></i>
           </button>
+
         </form>
       </div>
     </section>
 
+
+    <!-- CATEGORY NAVIGATION -->
     <section class="max-w-7xl mx-auto px-5 md:px-8 pt-7">
       <div class="flex items-center gap-3 overflow-x-auto pb-3">
-        <button
-          data-category="all"
-          class="categoryBtn shrink-0 bg-[#ff4500] text-white px-5 py-3 rounded-full text-sm font-bold"
-        >
-          <i class="fas fa-th-large mr-2"></i> All Listings.
+
+        <button data-category="all" class="categoryBtn shrink-0 bg-[#ff4500] text-white px-5 py-3 rounded-full text-sm font-bold">
+          <i class="fas fa-th-large mr-2"></i> All listings
         </button>
 
-        <button
-          data-category="real-estate"
-          class="categoryBtn shrink-0 bg-white border border-gray-200 px-5 py-3 rounded-full text-sm font-semibold hover:border-[#ff4500] hover:text-[#ff4500] transition"
-        >
+        <button data-category="real-estate" class="categoryBtn shrink-0 bg-white border border-gray-200 px-5 py-3 rounded-full text-sm font-semibold hover:border-[#ff4500] hover:text-[#ff4500] transition">
           <i class="fas fa-home mr-2"></i> Real Estate
         </button>
 
-        <button
-          data-category="automobiles"
-          class="categoryBtn shrink-0 bg-white border border-gray-200 px-5 py-3 rounded-full text-sm font-semibold hover:border-[#ff4500] hover:text-[#ff4500] transition"
-        >
+        <button data-category="automobiles" class="categoryBtn shrink-0 bg-white border border-gray-200 px-5 py-3 rounded-full text-sm font-semibold hover:border-[#ff4500] hover:text-[#ff4500] transition">
           <i class="fas fa-car mr-2"></i> Automobiles
         </button>
 
-        <button
-          data-category="gadgets"
-          class="categoryBtn shrink-0 bg-white border-gray-200 px-5 py-3 rounded-full text-sm font-semibold hover:border-[#ff4500] hover:text-[#ff4500] transition"
-        >
-          <i class="fas fa-car mr-2"></i>Gadgets
+        <button data-category="gadgets" class="categoryBtn shrink-0 bg-white border border-gray-200 px-5 py-3 rounded-full text-sm font-semibold hover:border-[#ff4500] hover:text-[#ff4500] transition">
+          <i class="fas fa-mobile-alt mr-2"></i> Gadgets
         </button>
+
       </div>
     </section>
 
+
+    <!-- MAIN MARKETPLACE -->
     <main class="max-w-7xl mx-auto px-5 md:px-8 py-6 pb-20">
-      <div class="grid lg:grid-cols-[250px_minmax(0,1fr)] gap-7 item-start">
-        <aside
-          class="hidden lg:block bg-white border border-gray-100 rounded-2xl p-5"
-        >
-          <div
-            class="flex items-center justify-between pb-5 border-b border-gray-100"
-          >
+
+      <div class="grid lg:grid-cols-[250px_minmax(0,1fr)] gap-7 items-start">
+
+        <!-- DESKTOP FILTERS -->
+        <aside class="hidden lg:block bg-white border border-gray-100 rounded-2xl p-5">
+
+          <div class="flex items-center justify-between pb-5 border-b border-gray-100">
             <h2 class="font-extrabold text-lg">
               <i class="fas fa-sliders-h text-[#ff4500] mr-2"></i>
               Filters
             </h2>
-            <button
-              id="clearFilters"
-              class="text-[#ff4500] text-xs font-bold hover:underline"
-            >
+            <button id="clearFilters" class="text-[#ff4500] text-xs font-bold hover:underline">
               Clear all
             </button>
           </div>
 
+          <!-- PRICE -->
           <div class="py-5 border-b border-gray-100">
-            <h3 class="font-bold text-sm mb-4">Price range(₦)</h3>
+            <h3 class="font-bold text-sm mb-4">Price range (₦)</h3>
 
             <div class="grid grid-cols-2 gap-2">
-              <input
-                id="minPrice"
-                type="number"
-                placeholder="Minimum"
-                class="w-full min-w-0 border border-gray-200 rounded-lg px-3 py-3 text-xs outline-none focus:border-[#ff4500]"
-              />
-              <input
-                id="maxPrice"
-                type="number"
-                placeholder="Maximum"
-                class="w-full min-w-0 border border-gray-200 rounded-lg px-3 py-3 text-xs ouline-none focus:border-[#ff4500]"
-              />
+              <input id="minPrice" type="number" placeholder="Minimum" class="w-full min-w-0 border border-gray-200 rounded-lg px-3 py-3 text-xs outline-none focus:border-[#ff4500]" />
+              <input id="maxPrice" type="number" placeholder="Maximum" class="w-full min-w-0 border border-gray-200 rounded-lg px-3 py-3 text-xs outline-none focus:border-[#ff4500]" />
             </div>
-            <button
-              id="applyPrice"
-              class="w-full bg-[#ff4500] text-white py-3 rounded-lg text-xs font-bold mt-3 hover:bg-[#db3900]"
-            >
+
+            <button id="applyPrice" class="w-full bg-[#ff4500] text-white py-3 rounded-lg text-xs font-bold mt-3 hover:bg-[#db3900]">
               Apply price
             </button>
           </div>
 
+          <!-- CONDITION -->
           <div class="py-5 border-b border-gray-100">
             <h3 class="font-bold text-sm mb-4">Condition</h3>
 
-            <label
-              class="flex items-center gap-3 text-sm text-gray-600 mb-3 cursor-pointer"
-            >
-              <input
-                type="checkbox"
-                name="condition"
-                value="Brand New"
-                class="accent-[#ff4500] w-4 h-4"
-              />
+            <label class="flex items-center gap-3 text-sm text-gray-600 mb-3 cursor-pointer">
+              <input type="checkbox" name="condition" value="Brand New" class="accent-[#ff4500] w-4 h-4" />
               Brand New
             </label>
 
-            <label
-              class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer"
-            >
-              <input
-                type="checkbox"
-                name="condition"
-                value="Used"
-                class="accent-[#ff4500] w-4 h-4"
-              />
+            <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+              <input type="checkbox" name="condition" value="Used" class="accent-[#ff4500] w-4 h-4" />
               Used
             </label>
           </div>
 
+          <!-- LOCATION -->
           <div class="py-5 border-b border-gray-100">
             <h3 class="font-bold text-sm mb-4">Location</h3>
 
             <div class="space-y-3">
               <label class="flex items-center gap-3 text-sm text-gray-600">
-                <input
-                  type="checkbox"
-                  name="area"
-                  value="Lagos"
-                  class="accent-[#ff4500] w-4 h-4"
-                />Lagos
+                <input type="checkbox" name="area" value="Lagos" class="accent-[#ff4500] w-4 h-4" />
+                Lagos
               </label>
               <label class="flex items-center gap-3 text-sm text-gray-600">
-                <input
-                  type="checkbox"
-                  name="area"
-                  value="Abuja"
-                  class="accent-[#ff4500] w-4 h-4"
-                />
+                <input type="checkbox" name="area" value="Abuja" class="accent-[#ff4500] w-4 h-4" />
                 Abuja
               </label>
               <label class="flex items-center gap-3 text-sm text-gray-600">
-                <input
-                  type="checkbox"
-                  name="area"
-                  value="Port Hacourt"
-                  class="accent-[#ff4500] w-4 h-4"
-                />
-                Port Hacourt
+                <input type="checkbox" name="area" value="Port Harcourt" class="accent-[#ff4500] w-4 h-4" />
+                Port Harcourt
               </label>
               <label class="flex items-center gap-3 text-sm text-gray-600">
-                <input
-                  type="checkbox"
-                  name="area"
-                  value="Ibadan"
-                  class="accent-[#ff4500] w-4 h-4"
-                />
+                <input type="checkbox" name="area" value="Ibadan" class="accent-[#ff4500] w-4 h-4" />
                 Ibadan
               </label>
             </div>
           </div>
 
+          <!-- LISTING TYPE -->
           <div class="pt-5">
             <h3 class="font-bold text-sm mb-4">Listing type</h3>
 
             <div class="space-y-3">
               <label class="flex items-center gap-3 text-sm text-gray-600">
-                <input
-                  type="checkbox"
-                  name="listingType"
-                  value="For Sale"
-                  class="accent-[#ff4500] w-4 h-4"
-                />
+                <input type="checkbox" name="listingType" value="For Sale" class="accent-[#ff4500] w-4 h-4" />
                 For Sale
               </label>
               <label class="flex items-center gap-3 text-sm text-gray-600">
-                <input
-                  type="checkbox"
-                  name="listingType"
-                  value="For Rent"
-                  class="accent-[#ff4500] w-4 h-4"
-                />
+                <input type="checkbox" name="listingType" value="For Rent" class="accent-[#ff4500] w-4 h-4" />
                 For Rent
               </label>
             </div>
           </div>
+
         </aside>
 
+
+        <!-- RESULTS -->
         <section class="min-w-0">
+
           <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+
             <div>
-              <h2 class="text-xl md:text-2xl font-extrabold">
-                Marketplace listings
-              </h2>
-              <p id="resultCount" class="text-gray-500 text-sm mt-1">
-                Loading listings...
-              </p>
+              <h2 class="text-xl md:text-2xl font-extrabold">Marketplace listings</h2>
+              <p id="resultCount" class="text-gray-500 text-sm mt-1">Loading listings...</p>
             </div>
+
             <div class="flex items-center gap-2 w-full sm:w-auto">
-              <button
-                id="openFilters"
-                class="lg:hidden flex-1 sm:flex-none border border-gray-200 bg-white rounded-xl px-4 py-3 text-sm font-semibold"
-              >
+
+              <button id="openFilters" class="lg:hidden flex-1 sm:flex-none border border-gray-200 bg-white rounded-xl px-4 py-3 text-sm font-semibold">
                 <i class="fas fa-sliders-h text-[#ff4500] mr-2"></i>
                 Filters
               </button>
 
-              <select
-                id="sorSelect"
-                class="flex-1 sm:flex-none bg-white border-gray-200 rounded-xl px-3 py-3 text-sm outline-none"
-              >
+              <select id="sortSelect" class="flex-1 sm:flex-none bg-white border border-gray-200 rounded-xl px-3 py-3 text-sm outline-none">
                 <option value="newest">Newest first</option>
                 <option value="low">Price: Low to high</option>
                 <option value="high">Price: High to low</option>
               </select>
+
             </div>
           </div>
 
-          <div
-            id="listingGrid"
-            class="grid grid-cols-2 xl:grid-cols-3 gap-3 sm:gap-5"
-          ></div>
 
-          <div
-            id="emptyState"
-            class="hidden bg-white border border-gray-100 rounded-2xl text-center py-6 px-5 mt-5"
-          >
-            <div
-              class="w-16 h-16 mx-auto rounded-full bg-orange-50 flex items-center justify-center text-[#ff4500] text-2xl mb-5"
-            >
+          <!-- PRODUCT GRID -->
+          <div id="listingGrid" class="grid grid-cols-2 xl:grid-cols-3 gap-3 sm:gap-5">
+
+          </div>
+
+
+          <!-- EMPTY STATE -->
+          <div id="emptyState" class="hidden bg-white border border-gray-100 rounded-2xl text-center py-16 px-5 mt-5">
+            <div class="w-16 h-16 mx-auto rounded-full bg-orange-50 flex items-center justify-center text-[#ff4500] text-2xl mb-5">
               <i class="fas fa-search"></i>
             </div>
-            <h3 class="font-extrabold text-xl">No listings founded</h3>
-            <p class="text-gray-500 text-sm mt-2">
-              Try changing your search or removing some filters.
-            </p>
-            <button
-              id="emptyClear"
-              class="mt-5 bg-[#ff4500] text-white px-6 py-3 rounded-xl text-sm font-bold"
-            >
+            <h3 class="font-extrabold text-xl">No listings found</h3>
+            <p class="text-gray-500 text-sm mt-2">Try changing your search or removing some filters.</p>
+            <button id="emptyClear" class="mt-5 bg-[#ff4500] text-white px-6 py-3 rounded-xl text-sm font-bold">
               Clear filters
             </button>
           </div>
+
         </section>
       </div>
     </main>
 
+
+    <!-- MOBILE FILTER DRAWER -->
     <div id="filterOverlay" class="hidden fixed inset-0 z-[100] bg-black/50">
-      <div
-        class="absolute right-0 top-0 h-full w-[88%] max-w-sm bg-white overflow-y-auto p-5"
-      >
-        <div
-          clas="flex items-center justify-between pb-5 border-b border-gray-100"
-        >
+
+      <div class="absolute right-0 top-0 h-full w-[88%] max-w-sm bg-white overflow-y-auto p-5">
+
+        <div class="flex items-center justify-between pb-5 border-b border-gray-100">
           <h2 class="font-extrabold text-lg">Filters</h2>
-          <button
-            id="closeFilters"
-            class="w-9 h-9 rounded-full bg-gray-100 text-gray-700"
-          >
+          <button id="closeFilters" class="w-9 h-9 rounded-full bg-gray-100 text-gray-700">
             <i class="fas fa-times"></i>
           </button>
         </div>
 
-        <div class="py-5 border border-gray-100">
+        <div class="py-5 border-b border-gray-100">
+          <h3 class="font-bold text-sm mb-4">Price range (₦)</h3>
+          <div class="grid grid-cols-2 gap-2">
+            <input id="mobileMinPrice" type="number" placeholder="Minimum" class="w-full min-w-0 border border-gray-200 rounded-lg px-3 py-3 text-xs outline-none focus:border-[#ff4500]" />
+            <input id="mobileMaxPrice" type="number" placeholder="Maximum" class="w-full min-w-0 border border-gray-200 rounded-lg px-3 py-3 text-xs outline-none focus:border-[#ff4500]" />
+          </div>
+        </div>
+
+        <div class="py-5 border-b border-gray-100">
           <h3 class="font-bold text-sm mb-4">Condition</h3>
           <div class="space-y-3">
             <label class="flex items-center gap-3 text-sm text-gray-600">
-              <input
-                type="checkbox"
-                name="mobileCondition"
-                value="Brand New"
-                class="accent-[#ff4500] w-4 h-4"
-              />
-              Brand New
+              <input type="checkbox" name="mobileCondition" value="Brand New" class="accent-[#ff4500] w-4 h-4" /> Brand New
             </label>
             <label class="flex items-center gap-3 text-sm text-gray-600">
-              <input
-                type="checkbox"
-                name="moblieCondition"
-                value="Used"
-                class="accent-[#ff4500] w-4 h-4"
-              />
-              Used
+              <input type="checkbox" name="mobileCondition" value="Used" class="accent-[#ff4500] w-4 h-4" /> Used
             </label>
           </div>
         </div>
 
-        <div class="py-5 border border-gray-100">
+        <div class="py-5 border-b border-gray-100">
           <h3 class="font-bold text-sm mb-4">Location</h3>
           <div class="space-y-3">
             <label class="flex items-center gap-3 text-sm text-gray-600">
-              <input
-                type="checkbox"
-                name="mobileArea"
-                value="Lagos"
-                class="accent-[#ff4500] w-4 h-4"
-              />
-              Lagos
+              <input type="checkbox" name="mobileArea" value="Lagos" class="accent-[#ff4500] w-4 h-4" /> Lagos
             </label>
             <label class="flex items-center gap-3 text-sm text-gray-600">
-              <input
-                type="checkbox"
-                name="mobileArea"
-                value="Abuja"
-                class="accent-[#ff4500] w-4 h-4"
-              />
-              Abuja
+              <input type="checkbox" name="mobileArea" value="Abuja" class="accent-[#ff4500] w-4 h-4" /> Abuja
             </label>
             <label class="flex items-center gap-3 text-sm text-gray-600">
-              <input
-                type="checkbox"
-                name="mobileArea"
-                value="Port Hacourt"
-                class="accent-[#ff4500] w-4 h-4"
-              />
-              Port Hacourt
+              <input type="checkbox" name="mobileArea" value="Port Harcourt" class="accent-[#ff4500] w-4 h-4" /> Port Harcourt
             </label>
             <label class="flex items-center gap-3 text-sm text-gray-600">
-              <input
-                type="checkbox"
-                name="mobileCondition"
-                value="Ibadan"
-                class="accent-[#ff4500] w-4 h-4"
-              />
-              Ibadan
+              <input type="checkbox" name="mobileArea" value="Ibadan" class="accent-[#ff4500] w-4 h-4" /> Ibadan
             </label>
           </div>
         </div>
 
         <div class="py-5">
-          <h3 class="font-bold text-sm mb-4">Listings type</h3>
+          <h3 class="font-bold text-sm mb-4">Listing type</h3>
           <div class="space-y-3">
             <label class="flex items-center gap-3 text-sm text-gray-600">
-              <input
-                type="checkbox"
-                name="mobileType"
-                value="For Sale"
-                class="accent-[#ff4500] w-4 h-4"
-              />
-              For Sale
+              <input type="checkbox" name="mobileType" value="For Sale" class="accent-[#ff4500] w-4 h-4" /> For Sale
             </label>
             <label class="flex items-center gap-3 text-sm text-gray-600">
-              <input
-                type="checkbox"
-                name="mobileType"
-                value="For Rent"
-                class="accent-[#ff4500] w-4 h-4"
-              />
-              For Rent
+              <input type="checkbox" name="mobileType" value="For Rent" class="accent-[#ff4500] w-4 h-4" /> For Rent
             </label>
           </div>
         </div>
+
         <div class="flex gap-3 sticky bottom-0 bg-white py-3">
-          <button
-            id="mobileClear"
-            class="flex-1 border border-gray-200 rounded-xl py-3 font-bold text-sm"
-          >
+          <button id="mobileClear" class="flex-1 border border-gray-200 rounded-xl py-3 font-bold text-sm">
             Clear
           </button>
-          <button
-            id="mobileApply"
-            class="flex-1 bg-[#ff4500] text-white rounded-xl py-3 font-bold text-sm"
-          >
+          <button id="mobileApply" class="flex-1 bg-[#ff4500] text-white rounded-xl py-3 font-bold text-sm">
             Apply filters
           </button>
         </div>
+
       </div>
     </div>
+
+
+    <!-- FOOTER -->
     <footer class="bg-gray-950 text-white px-5 md:px-8 py-12">
-      <div class="maxa-w-7xl mx-auto">
-        <div
-          class="flex flex-col md:flex-row items-start justify-between gap-8 pb-10 border border-gray-800"
-        >
+
+      <div class="max-w-7xl mx-auto">
+
+        <div class="flex flex-col md:flex-row items-start justify-between gap-8 pb-10 border-b border-gray-800">
+
           <div>
-            <img
-              src="logo.png"
-              alt="Click-It.com"
-              class="h-12 w-auto brightness-0 invert"
-            />
+            <img src="logo.png" alt="Click-It.com" class="h-12 w-auto brightness-0 invert" />
             <p class="text-gray-400 text-sm mt-4 max-w-sm leading-relaxed">
-              Discover amazing deals on properties, automobiles and gadgets.
-              Everything you need, all in one place.
+              Discover amazing deals on properties, automobiles and gadgets. Everything you need, all in one place.
             </p>
           </div>
+
           <div class="grid grid-cols-2 gap-x-12 gap-y-4 text-sm">
             <a href="index.html" class="text-gray-400 hover:text-white">Home</a>
-            <a href="about.html" class="text-gray-400 hover:text-white"
-              >About us</a
-            >
-            <a href="contact.html" class="text-gray-400 hover:text-white"
-              >Contact</a
-            >
-            <a href="terms.html" class="text-gray-400 hover:text-white"
-              >Terms</a
-            >
-            <a href="privacy.html" class="text-gray-400 hover:text-white"
-              >Privacy</a
-            >
-            <a href="register.html" class="text=gray-400 hover:text-white"
-              >Become a seller</a
-            >
+            <a href="about.html" class="text-gray-400 hover:text-white">About us</a>
+            <a href="contact.html" class="text-gray-400 hover:text-white">Contact</a>
+            <a href="terms.html" class="text-gray-400 hover:text-white">Terms</a>
+            <a href="privacy.html" class="text-gray-400 hover:text-white">Privacy</a>
+            <a href="register.html" class="text-gray-400 hover:text-white">Become a seller</a>
           </div>
+
         </div>
+
         <p class="text-gray-500 text-xs text-center pt-7">
-          @ 2026 Click-It.com All rights reserved.
+          © 2026 Click-It.com. All rights reserved.
         </p>
+
       </div>
     </footer>
 
+
+    <!-- JAVASCRIPT -->
     <script>
+      // SAMPLE MARKETPLACE DATA
+      // These will eventually come from the backend.
+
       const listings = [
         {
           id: 1,
-          title: "Modern 3 bedroom Apartment",
+          title: "Modern 3 Bedroom Apartment",
           category: "real-estate",
           price: 85000000,
           location: "Lekki, Lagos",
@@ -557,9 +401,8 @@
           condition: "Brand New",
           type: "For Sale",
           tag: "Featured",
-          image:
-            "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800",
-          date: 9,
+          image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800",
+          date: 9
         },
         {
           id: 2,
@@ -570,10 +413,9 @@
           area: "Lagos",
           condition: "Used",
           type: "For Sale",
-          tag: "popular",
-          image:
-            "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800",
-          date: 8,
+          tag: "Popular",
+          image: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800",
+          date: 8
         },
         {
           id: 3,
@@ -585,27 +427,25 @@
           condition: "Used",
           type: "For Sale",
           tag: "Hot Deal",
-          image:
-            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOcRhQHNBwa6gcBqvxLFKTRgXqyI9s7y-6uVkxm4ykvg&s=10",
-          date: 7,
+          image: "https://th.bing.com/th/id/OIF.ukIDvAoHgJdMp77QQZ8FPA?w=132&h=183&c=7&r=0&o=7&pid=1.7&rm=3",
+          date: 7
         },
         {
           id: 4,
-          title: "Luxury 4 bedroom Duplex",
+          title: "Luxury 4 Bedroom Duplex",
           category: "real-estate",
           price: 120000000,
-          locstion: "Gwaripa, Abuja",
+          location: "Gwarinpa, Abuja",
           area: "Abuja",
           condition: "Brand New",
           type: "For Sale",
           tag: "New",
-          image:
-            "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800",
-          date: 6,
+          image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800",
+          date: 6
         },
         {
           id: 5,
-          title: "Mercedes-Benz c300 2018",
+          title: "Mercedes-Benz C300 2018",
           category: "automobiles",
           price: 32000000,
           location: "Victoria Island, Lagos",
@@ -613,23 +453,21 @@
           condition: "Used",
           type: "For Sale",
           tag: "Verified",
-          image:
-            "https://th.bing.com/th/id/OIP.jCAtw14tiCItTVggGW3y8gHaFj?w=280&h=211&c=7&r=0&o=7&pid=1.7&rm=3",
-          date: 5,
+          image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800",
+          date: 5
         },
         {
           id: 6,
-          title: "Samsung Galaxy s24 Ultra",
+          title: "Samsung Galaxy S24 Ultra",
           category: "gadgets",
           price: 1250000,
           location: "Port Harcourt",
           area: "Port Harcourt",
-          conditon: "Brand New",
+          condition: "Brand New",
           type: "For Sale",
           tag: "Brand New",
-          image:
-            "https://th.bing.com/th/id/OIF.eTSxRsQp2wboQbY6re3TzQ?w=132&h=187&c=7&r=0&o=7&pid=1.7&rm=3",
-          date: 4,
+          image: "https://th.bing.com/th/id/OIF.pbnZVM2fzIXr5sfinJau3Q?w=181&h=241&c=7&r=0&o=7&pid=1.7&rm=3",
+          date: 4
         },
         {
           id: 7,
@@ -641,22 +479,21 @@
           condition: "Used",
           type: "For Rent",
           tag: "For Rent",
-          image:
-            "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800",
-          date: 3,
+          image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800",
+          date: 3
         },
         {
           id: 8,
-          title: "Apple MacBook pro M2",
+          title: "Apple MacBook Pro M2",
           category: "gadgets",
+          price: 1850000,
           location: "Ibadan",
           area: "Ibadan",
           condition: "Used",
           type: "For Sale",
           tag: "Good Deal",
-          image:
-            "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800",
-          date: 2,
+          image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800",
+          date: 2
         },
         {
           id: 9,
@@ -668,12 +505,13 @@
           condition: "Used",
           type: "For Sale",
           tag: "Popular",
-          image:
-            "data:image/webp;base64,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",
-          date: 1,
-        },
+          image: "https://th.bing.com/th/id/OIP.aPZwguxqUxoPYzsRL3MC1QHaE8?w=276&h=184&c=7&r=0&o=7&pid=1.7&rm=3",
+          date: 1
+        }
       ];
 
+
+      // STATE
       let activeCategory = "all";
       let searchTerm = "";
       let searchLocation = "";
@@ -684,75 +522,78 @@
 
       const listingGrid = document.getElementById("listingGrid");
       const resultCount = document.getElementById("resultCount");
-      const emptyState = documnet.getElementById("emptyState");
+      const emptyState = document.getElementById("emptyState");
 
+
+      // FORMAT PRICE
       function formatPrice(price) {
-        return "₦" + price.toLocalString("en-NG");
+        return "₦" + price.toLocaleString("en-NG");
       }
 
+
+      // CATEGORY LABEL
       function categoryName(category) {
         const names = {
-          "real-estae": "Real Estate",
-          automobiles: "Automobiles",
-          gadgets: "Gadgets",
+          "real-estate": "Real Estate",
+          "automobiles": "Automobiles",
+          "gadgets": "Gadgets"
         };
 
         return names[category];
       }
 
+
+      // GET ACTIVE FILTERS
       function getCheckedValues(name) {
-        return [
-          ...document.querySelectorAll('input[name="${name}"]:checked'),
-        ].map((input) => input.value);
+        return [...document.querySelectorAll(`input[name="${name}"]:checked`)]
+          .map(input => input.value);
       }
 
+
+      // FILTER AND SORT LISTINGS
       function getFilteredListings() {
         let results = [...listings];
 
         if (activeCategory !== "all") {
-          results = results.filter((item) => item.category === activeCategory);
+          results = results.filter(item => item.category === activeCategory);
         }
 
         if (searchTerm) {
-          results = results.filter(
-            (item) =>
-              item.title.toLowerCase().includes(searchTerm) ||
-              item.category.toLowerCase().includes(searchTerm) ||
-              item.location.toLowerCase().includes(searchTerm),
+          results = results.filter(item =>
+            item.title.toLowerCase().includes(searchTerm) ||
+            item.category.toLowerCase().includes(searchTerm) ||
+            item.location.toLowerCase().includes(searchTerm)
           );
         }
 
         if (searchLocation) {
-          result = results.filter((item) =>
-            item.location.toLowerCase().includes(searchLocation),
+          results = results.filter(item =>
+            item.location.toLowerCase().includes(searchLocation)
           );
         }
 
         if (minimumPrice !== "") {
-          results = results.filter(
-            (item) => item.price >= Number(minimumPrice),
-          );
+          results = results.filter(item => item.price >= Number(minimumPrice));
         }
 
         if (maximumPrice !== "") {
-          results = result.filter((item) => item.price <= Number(maximumPrice));
+          results = results.filter(item => item.price <= Number(maximumPrice));
         }
 
-        const conditions = getCheckValues("condition");
+        const conditions = getCheckedValues("condition");
         const areas = getCheckedValues("area");
         const types = getCheckedValues("listingType");
 
-        if (condition.length) {
-          results = results.filter((items) =>
-            conditions.includes(item.condition),
-          );
+        if (conditions.length) {
+          results = results.filter(item => conditions.includes(item.condition));
         }
+
         if (areas.length) {
-          results = results.filter((item) => areas.includes(items.area));
+          results = results.filter(item => areas.includes(item.area));
         }
 
         if (types.length) {
-          results = results.filter((item) => types.includes(item.type));
+          results = results.filter(item => types.includes(item.type));
         }
 
         const sort = document.getElementById("sortSelect").value;
@@ -768,41 +609,42 @@
         return results;
       }
 
+
+      // RENDER LISTINGS
       function renderListings() {
-        const reults = getFilteredListings();
+        const results = getFilteredListings();
 
-        resultCount.textContent = `Showing ${results.length} listing${result.length === 1 ? "" : "s"}`;
+        resultCount.textContent =
+          `Showing ${results.length} listing${results.length === 1 ? "" : "s"}`;
 
-        emptyState.classList.toggle("hidden", result.length !== 0);
+        emptyState.classList.toggle("hidden", results.length !== 0);
         listingGrid.classList.toggle("hidden", results.length === 0);
 
-        listingGrid.innerHTML = results
-          .map(
-            (item) => `
-        <article class="group bg-white rounded-2xl overflow-hidden border border-gray-100 hover:border-orange-200 hover:shadow-xl hover:shadow-orange-100/50 transition duration-300">
+        listingGrid.innerHTML = results.map(item => `
+          <article class="group bg-white rounded-2xl overflow-hidden border border-gray-100 hover:border-orange-200 hover:shadow-xl hover:shadow-orange-100/50 transition duration-300">
 
-         <div class="relative overflow-hidden aspect-[4/3] bg-gray-100">
+            <div class="relative overflow-hidden aspect-[4/3] bg-gray-100">
 
-          <img
-          src="${item.image}"
-          alt="${item.title}"
-          loading="lazy"
-          class="w-full h-full object-cover group-hover:scale-105 transition durarion-500"
-          onerror="this.src='https://placehold.co/600x400?text=Click-It+Listing'"
-          />
+              <img
+                src="${item.image}"
+                alt="${item.title}"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                onerror="this.src='https://placehold.co/600x400?text=Click-It+Listing'"
+              />
 
-          <span class="absolute top-3 left-3 bg-white text-gray-800 text-[10px] sm:text-xs font-bold px-3 py-2 rounded-full shadow-sm">
-            ${item.tag}
-            </span>
+              <span class="absolute top-3 left-3 bg-white text-gray-800 text-[10px] sm:text-xs font-bold px-3 py-2 rounded-full shadow-sm">
+                ${item.tag}
+              </span>
 
-            <button
-            type="button"
-            onclick="toggleFavourite(${item.id})"
-            aria-label="Toggle favourite"
-            class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white shadow-md flex items-center justify-center ${favourites.has(item.id) ? "text-[#ff4500]" : "text-gray-500"} hover:text-[#ff4500] transition"
-            >
-            <i class="${favourites.has(item.id) ? "fas" : "far"} fa-heart"></i>
-            </button>
+              <button
+                type="button"
+                onclick="toggleFavourite(${item.id})"
+                aria-label="Toggle favourite"
+                class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white shadow-md flex items-center justify-center ${favourites.has(item.id) ? 'text-[#ff4500]' : 'text-gray-500'} hover:text-[#ff4500] transition"
+              >
+                <i class="${favourites.has(item.id) ? 'fas' : 'far'} fa-heart"></i>
+              </button>
 
             </div>
 
@@ -810,63 +652,65 @@
 
               <p class="text-[#ff4500] text-[9px] sm:text-[10px] font-extrabold uppercase tracking-wider mb-2">
                 ${categoryName(item.category)}
-                </p>
+              </p>
 
-                <h3 class="font-extrabold text-sm sm:text-base leading-snug line-clamp-2 min-h-10">
-                  ${item.title}
-                  </h3>
+              <h3 class="font-extrabold text-sm sm:text-base leading-snug line-clamp-2 min-h-10">
+                ${item.title}
+              </h3>
 
-                  <p class="text-gray-400 text-[10px] sm:text-xs mt-2 flex items-center gap-1">
-                    <i class="fas fa-map-marker-alt text-[#ff4500]"></i>
-                    ${item.location}
-                    </p>
+              <p class="text-gray-400 text-[10px] sm:text-xs mt-2 flex items-center gap-1">
+                <i class="fas fa-map-marker-alt text-[#ff4500]"></i>
+                ${item.location}
+              </p>
 
-                    <div class="flex items-center justify-between gap-2 border-t border-gray-100 mt-4 pt-3">
+              <div class="flex items-center justify-between gap-2 border-t border-gray-100 mt-4 pt-3">
 
-                      <span class="font-extrabold text-sm sm:text-base">
-                        ${formatPrice(item.price)}
-                        </span>
+                <span class="font-extrabold text-sm sm:text-base">
+                  ${formatPrice(item.price)}
+                </span>
 
-                        <span class="bg-gray-100 text-gray-600 text-[9px] sm:text-[10px] px-2 py-1.5 rounded-lg whitespace-nowrap ">
-                          ${item.condition}
-                          </span>
+                <span class="bg-gray-100 text-gray-600 text-[9px] sm:text-[10px] px-2 py-1.5 rounded-lg whitespace-nowrap">
+                  ${item.condition}
+                </span>
 
-                          </div>
+              </div>
 
-                          </div>
-                          </article>
-                          `,
-          )
-          .join("");
+            </div>
+          </article>
+        `).join("");
       }
 
 
+      // FAVOURITES
       function toggleFavourite(id) {
         if (favourites.has(id)) {
           favourites.delete(id);
         } else {
-          favorites.add(id);
+          favourites.add(id);
         }
 
         renderListings();
       }
 
-      document.getElementById("searchForm").addEventListner("subtit", event => {
-        event.preventDEfault();
 
-        searchTerm = document.getElementById("searchinput").value.trim().toLowerCase();
+      // SEARCH
+      document.getElementById("searchForm").addEventListener("submit", event => {
+        event.preventDefault();
+
+        searchTerm = document.getElementById("searchInput").value.trim().toLowerCase();
         searchLocation = document.getElementById("locationInput").value.trim().toLowerCase();
         activeCategory = document.getElementById("categorySelect").value;
 
-        updateCategoryButtons ();
+        updateCategoryButtons();
         renderListings();
       });
 
 
-      document.querySelectorAll(".categoryBtn").forEach(button =activeCategory => {
+      // CATEGORY BUTTONS
+      document.querySelectorAll(".categoryBtn").forEach(button => {
         button.addEventListener("click", () => {
-          activeCategory = button.datset.category;
-          document.getElementById("categorySelect").value = actveCategory;
+          activeCategory = button.dataset.category;
+          document.getElementById("categorySelect").value = activeCategory;
 
           updateCategoryButtons();
           renderListings();
@@ -875,7 +719,7 @@
 
 
       function updateCategoryButtons() {
-        document.querySelectorAll("categoryBtn").forEach(button => {
+        document.querySelectorAll(".categoryBtn").forEach(button => {
           const active = button.dataset.category === activeCategory;
 
           button.classList.toggle("bg-[#ff4500]", active);
@@ -887,38 +731,147 @@
       }
 
 
+      // PRICE FILTER
       document.getElementById("applyPrice").addEventListener("click", () => {
-        mnimummPrice = document.getElementById("mnPrice").value;
-        maximumPrice = document.getElentById("maxPrice").value;
+        minimumPrice = document.getElementById("minPrice").value;
+        maximumPrice = document.getElementById("maxPrice").value;
         renderListings();
       });
 
 
-      document.getElmentById("sortSelet").addEventListener("change", renderListings);
+      // SORT
+      document.getElementById("sortSelect").addEventListener("change", renderListings);
 
 
-      document.querySlectoryAll('input[name="condition"], input[name="area"], input[name="listingsType"]')
-       .forEach(input =>input.addEventListener("change", renderListings));
+      // CHECKBOX FILTERS
+      document.querySelectorAll('input[name="condition"], input[name="area"], input[name="listingType"]')
+        .forEach(input => input.addEventListener("change", renderListings));
 
 
-
-       function clearAllFilters() {
+      // CLEAR FILTERS
+      function clearAllFilters() {
         activeCategory = "all";
         searchTerm = "";
-        searchLOcation = "";
-        mninimumPrice = "";
+        searchLocation = "";
+        minimumPrice = "";
         maximumPrice = "";
 
         document.getElementById("searchInput").value = "";
         document.getElementById("locationInput").value = "";
-        document.getElementById("category")
+        document.getElementById("categorySelect").value = "all";
+        document.getElementById("minPrice").value = "";
+        document.getElementById("maxPrice").value = "";
 
-       }
+        document.querySelectorAll('input[type="checkbox"]').forEach(input => {
+          input.checked = false;
+        });
+
+        updateCategoryButtons();
+        renderListings();
+      }
+
+      document.getElementById("clearFilters").addEventListener("click", clearAllFilters);
+      document.getElementById("emptyClear").addEventListener("click", clearAllFilters);
 
 
+      // MOBILE MENU
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const menuIcon = menuBtn.querySelector("i");
+
+      menuBtn.addEventListener("click", () => {
+        const isOpen = mobileMenu.classList.toggle("hidden");
+
+        menuIcon.classList.toggle("fa-bars", isOpen);
+        menuIcon.classList.toggle("fa-times", !isOpen);
+
+        menuBtn.setAttribute("aria-expanded", String(!isOpen));
+      });
 
 
+      // MOBILE FILTER DRAWER
+      const filterOverlay = document.getElementById("filterOverlay");
+
+      document.getElementById("openFilters").addEventListener("click", () => {
+        filterOverlay.classList.remove("hidden");
+      });
+
+      document.getElementById("closeFilters").addEventListener("click", () => {
+        filterOverlay.classList.add("hidden");
+      });
+
+      filterOverlay.addEventListener("click", event => {
+        if (event.target === filterOverlay) {
+          filterOverlay.classList.add("hidden");
+        }
+      });
+
+
+      // APPLY MOBILE FILTERS
+      document.getElementById("mobileApply").addEventListener("click", () => {
+        minimumPrice = document.getElementById("mobileMinPrice").value;
+        maximumPrice = document.getElementById("mobileMaxPrice").value;
+
+        document.getElementById("minPrice").value = minimumPrice;
+        document.getElementById("maxPrice").value = maximumPrice;
+
+        // Copy mobile checkbox selections into desktop filter state.
+        const groups = [
+          ["mobileCondition", "condition"],
+          ["mobileArea", "area"],
+          ["mobileType", "listingType"]
+        ];
+
+        groups.forEach(([mobileName, desktopName]) => {
+          const selected = [...document.querySelectorAll(`input[name="${mobileName}"]:checked`)]
+            .map(input => input.value);
+
+          document.querySelectorAll(`input[name="${desktopName}"]`).forEach(input => {
+            input.checked = selected.includes(input.value);
+          });
+        });
+
+        filterOverlay.classList.add("hidden");
+        renderListings();
+      });
+
+
+      // CLEAR MOBILE FILTERS
+      document.getElementById("mobileClear").addEventListener("click", () => {
+        document.getElementById("mobileMinPrice").value = "";
+        document.getElementById("mobileMaxPrice").value = "";
+
+        document.querySelectorAll(
+          'input[name="mobileCondition"], input[name="mobileArea"], input[name="mobileType"]'
+        ).forEach(input => input.checked = false);
+
+        document.querySelectorAll(
+          'input[name="condition"], input[name="area"], input[name="listingType"]'
+        ).forEach(input => input.checked = false);
+
+        minimumPrice = "";
+        maximumPrice = "";
+
+        document.getElementById("minPrice").value = "";
+        document.getElementById("maxPrice").value = "";
+
+        renderListings();
+      });
+
+
+      // READ SEARCH PARAMETERS FROM HOMEPAGE
+      const params = new URLSearchParams(window.location.search);
+
+      document.getElementById("searchInput").value = params.get("q") || "";
+      document.getElementById("categorySelect").value = params.get("category") || "all";
+
+      searchTerm = (params.get("q") || "").trim().toLowerCase();
+      activeCategory = params.get("category") || "all";
+
+      updateCategoryButtons();
+      renderListings();
 
     </script>
+
   </body>
 </html>

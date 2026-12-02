@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate | Click-It</title>
+
+     <script src="tailwind.js"></script>
+  <link rel="stylesheet" href="icons/all.min.css">
+  <script src="icons/all.min.js"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="logo.png" alt="Click-It Logo" class="h-10 w-auto">
+            </a>
+
+            <div class="hidden md:flex itemms-center gap-8 font-medium text-sm">
+                <a href="index.html" class="hover:text-orange-600">Home</a>
+                <a href="real-estate.html" class="text-orange-600">Real Estate</a>
+                <a href="automobiles.html" class="hover:text-orange-600">Automobiles</a>
+                <a href="gadagets.html" class="hover:text-orange-600">Gadgets</a>
+                <a href="about.html" class="hover:text-orange-600">About</a>
+            </div>
+
+            <div class="hidden md:flex items-center gap-3">
+               <a href="login.html" class="font-semibold text-sm hover:text-orange-600">Log in</a>
+                <a href="register.html" class="bg-orange-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-orange-700">
+                  Join Click-It  
+                </a>
+            </div>
+
+            <button id="menuBtn" class="md:hidden text-2xl text-gray-700" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobileMenu" class="hidden md:hidden border-t bg-white px-5 py-4 space-y-4">
+           <a href="index.html" class="block">Homw</a>
+           <a href="real-estate.html" class="block text-orange-600 font-semibold">Real Estate</a>
+           <a href="automobiles.html" class="block">Automobiles</a>
+           <a href="gadgets.html" class="block">Gadgets</a>
+           <a href="about.html" class="block">About</a>
+           <div class="flex gap-3 pt-2">
+            <a href="login.html" class="flex-1 text-center border rounded-lg py-2">Log in</a>
+            <a href="register.html" class="flex-1 text-center bg-orange-600 text-white rounded-lg py-2">Register</a>
+           </div> 
+        </div>
+    </header>
+
+
+    
+</body>
+</html>

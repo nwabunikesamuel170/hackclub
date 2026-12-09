@@ -603,78 +603,195 @@
           <i class="fas fa-house-circle-xmark text-5xl text-gray-300"></i>
           <h3 class="text-xl font-bold mt-5">No Properties found</h3>
           <p class="text-gray-500 mt-2">Try changing your search filters.</p>
-          <button id="emptyClear" class="mt-5 bg-orange-600 text-white px-6 py-3 rounded-lg font-semibold">Clear filters</button>
-
+          <button
+            id="emptyClear"
+            class="mt-5 bg-orange-600 text-white px-6 py-3 rounded-lg font-semibold"
+          >
+            Clear filters
+          </button>
         </div>
       </div>
     </section>
 
-
-
-<section class="max-w-7xl mx-auto px-5 py-16">
-  <div class="bg-orange-600 rounded-3xl overflow-hidden p-8 md:p-14 text-white flex flex-col md:flex-row items-ceneter justify-between gap-8">
-    <div>
-      <p class="text-orange-100 text-sm font-semibold uppercase tracking-wider">Have a property?</p>
-      <h2 class="text-3xl md:text-4xl font-bold mt-3">Put your property in front of buyers.</h2>
-      <P class="text-orange-100 mt-4 max-w-xl">Reach people searching for their next home, land or commercial space on Click-It.</P>
-
-    </div>
-    <a href="register.html" class="shrink-0 bg-white text-orange-600 px-7 py-4 rounded-xl font-bold hover:bg-gray-100 transition">
-      Start selling <i class="fas fa-arrow-right ml-2"></i>
-    </a>
-  </div>
-</section>
-
-
-<footer class="bg-gray-950 text-gray-300 pt-14 pb-8">
-  <div class="max-w-7xl mx-auto px-5">
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12">
-
-      <div>
-        <img src="logo.png" alt="Click-It" class="h-10 mb-5">
-        <p class="text-sm text-gray-400 leading-7">
-          Find it. Click it. Own it. Your marketplace for properties, autombiles and gadgets.
-        </p>
+    <section class="max-w-7xl mx-auto px-5 py-16">
+      <div
+        class="bg-orange-600 rounded-3xl overflow-hidden p-8 md:p-14 text-white flex flex-col md:flex-row items-ceneter justify-between gap-8"
+      >
+        <div>
+          <p
+            class="text-orange-100 text-sm font-semibold uppercase tracking-wider"
+          >
+            Have a property?
+          </p>
+          <h2 class="text-3xl md:text-4xl font-bold mt-3">
+            Put your property in front of buyers.
+          </h2>
+          <p class="text-orange-100 mt-4 max-w-xl">
+            Reach people searching for their next home, land or commercial space
+            on Click-It.
+          </p>
+        </div>
+        <a
+          href="register.html"
+          class="shrink-0 bg-white text-orange-600 px-7 py-4 rounded-xl font-bold hover:bg-gray-100 transition"
+        >
+          Start selling <i class="fas fa-arrow-right ml-2"></i>
+        </a>
       </div>
+    </section>
 
-      <div>
-        <h3 class="text-whitefont-bold mb-5">Account</h3>
-        <div class="space-y-3 text-sm">
-          <a href="login.html" class="block hover:text-orange-500">Log in</a>
-          <a href="register.html" class="block hover:text-orange-500">Create account</a>
-          <a href="register.html" class="block hover:text-orange-500">Sell a property</a>
+    <footer class="bg-gray-950 text-gray-300 pt-14 pb-8">
+      <div class="max-w-7xl mx-auto px-5">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12"
+        >
+          <div>
+            <img src="logo.png" alt="Click-It" class="h-10 mb-5" />
+            <p class="text-sm text-gray-400 leading-7">
+              Find it. Click it. Own it. Your marketplace for properties,
+              autombiles and gadgets.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-whitefont-bold mb-5">Account</h3>
+            <div class="space-y-3 text-sm">
+              <a href="login.html" class="block hover:text-orange-500"
+                >Log in</a
+              >
+              <a href="register.html" class="block hover:text-orange-500"
+                >Create account</a
+              >
+              <a href="register.html" class="block hover:text-orange-500"
+                >Sell a property</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-white font-bold mb-5">Contact</h3>
+            <div class="space-y-3 text-sm">
+              <p>
+                <i class="fas fa-envelope mr-2 text-orange-500"></i
+                >hello@click-it.com
+              </p>
+              <p><i class="fas fa-globe mr-2 text-orange-500"></i>Nigeria</p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-800 pt-7 flex flex-col md:flex-row justify-between gap-4 text-sm text-gray-500"
+        >
+          <p>@ 2026 click-It. All rights reserved.</p>
+          <div class="flex gap-5">
+            <a href="#" class="hover:text-white">Privacy Policy</a>
+            <a href="#" class="hover:text-white">Terms of Service</a>
+          </div>
         </div>
       </div>
+    </footer>
 
-      <div>
-        <h3 class="text-white font-bold mb-5">Contact</h3>
-        <div class="space-y-3 text-sm">
-          <p><i class="fas fa-envelope mr-2 text-orange-500"></i>hello@click-it.com</p>
-          <p><i class="fas fa-globe mr-2 text-orange-500"></i>Nigeria</p>
-        </div>
-      </div>
-    </div>
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
 
-    <div class="border-t border-gray-800 pt-7 flex flex-col md:flex-row justify-between gap-4 text-sm text-gray-500">
-      <P>@ 2026 click-It. All rights reserved.</P>
-      <div class="flex gap-5">
-        <a href="#" class="hover:text-white">Privacy Policy</a>
-        <a href="#" class="hover:text-white">Terms of Service</a>
-      </div>
-    </div>
-  </div>
-</footer>
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+        menuBtn.innerHTML = mobileMenu.classList.contains("hidden")
+          ? '<i class="fas fa-bars"></i>'
+          : '<i class="fas fa-times"></i>';
+      });
 
+      const cards = [...document.querySelectorAll(".property-card")];
+      const typeButtons = document.querySelectorsAll(".property-type");
+      const categoryButtons = document.querySelectorAll(".category-card");
 
-<script>
-  const menuBtn = document.getElementById("menuBtn");
-  const mobileMenu = document.getElementById("mobileMenu");
+      const locationInput = document.getElementById("locationInput");
+      const categoryInput = document.getElementById("propertyCategory");
+      const maxPriceInput = document.getElementById("maxPrice");
+      const sortInput = document.getElementById("sortProperties");
+      const resultCount = document.getElementById("resultCount");
+      const emptyState = document.getElementById("emptyState");
+      const propertyGrid = document.getElementById("propertyGrid");
 
-  menuBtn.addEventListener("click", () =>{
+      let selectedType = "All";
 
-  })
-</script>
+      function filterProperties() {
+        const location = locationInput.value.trim().lowerCase();
+        const category = categoryInput.value;
+        const maxPrice = Number(maxPrice.value);
 
+        let visibleCards = cards.filter((card) => {
+          const matchesType =
+            selectedType === "All" || card.dataset.type === selectedType;
+          const matchesLocation = card.dataset.location
+            .toLowerCase()
+            .includes(location);
+          const matchesCategory =
+            category === "All" || card.datset.category === category;
+          const matchesPrice =
+            maxPrice === 0 || Number(card.dataset.price) <= maxPrice;
+
+          return (
+            matchesType && matchesLocation && matchesCategory && matchesPrice
+          );
+        });
+
+        if (sortInput.value === "low") {
+          visibleCards.sort(
+            (a, b) => Number(a.dataset.pricee) - Number(b.dataser.price),
+          );
+        } else if (sortInput.value === "high") {
+          visibleCards.sort(
+            (a, b) => Number(b.dataset.price) - Number(a.dataset.price),
+          );
+        }
+
+        cards.forEach((card) => card.classList.add("hidden"));
+        visibleCards.forEach((card) => {
+          card.classList.remove("hidden");
+          propertyGrid.appendChild(card);
+        });
+
+        resultCount.textContent = `Showing ${visibleCards.length} of ${cards.length} properties`;
+        emptyState.classList.toggle("hidden", visilbleCards.length !== 0);
+      }
+
+      document
+        .getElementById("propertySearch")
+        .addEveentListener("submit", (event) => {
+          event.preventDefault();
+          filterProperties();
+          document
+            .getElementById("properties")
+            .scrollIntoView({ behavior: "smooth" });
+        });
+
+      typeButtons.forEach((button) => {
+        button.addEventLIstener("click", () => {
+          selectedType = button.dataset.type;
+
+          typeButtons.forEach((item) => {
+            item.classList.remove("bg-orange-600", "text-white");
+            item.classList.add("bg-gray-100");
+          });
+
+          button.classList.add("bg-orange-600", "text-white");
+          button.classList.add("bg-gray-100");
+
+          filterProperties();
+
+        });
+      });
+
+      categoryButtons.forEach(button => {
+        button.addEventListener("click", () => {
+          categoryInput.value = button.dataset.category;
+          filterProperties();
+          document.getElementById
+        })
+      })
+    </script>
   </body>
 </html>

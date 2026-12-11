@@ -789,9 +789,47 @@
         button.addEventListener("click", () => {
           categoryInput.value = button.dataset.category;
           filterProperties();
-          document.getElementById
-        })
-      })
+          document.getElementById("properties").scrollIntoView({ behavior: "smooth"});
+        });
+      });
+      [categoryInput, maxPriceInput, sortInput].forEach(input => {
+        input.addEventListener("change", filterProperties);
+      });
+
+      function clearFilters() {
+        locationInput.value = "";
+        categoryInput.value = "All";
+        maxPriceInput.value = "0";
+        sortInput.value = "featured";
+        selectedType = "All";
+
+        typeButtons.forEach(button => {
+          button.classList.remove("bg-orange-600", "text-white");
+          button.classList.add("bg-gray-100");
+        });
+
+        typeButtons[0].classList.add("bg-orange-600", "text-white");
+        typeButtons[0].classList.remove("bg-gray-100");
+
+        filterProperties();
+      }
+
+      document.getElementById("clearFilters").addEventListener("click", clearFilters);
+      document.getElementById("emptyClear").addEventListener("click", clearFilters);
+
+      document.querySelectorAll(".favorite").forEach(button => {
+        button.addEventListener("click", () => {
+          const icon = button.querySelector("i");
+          const active = icon.classList.contains("fas");
+
+          icon.classList.toggle("fas", !active);
+          icon.classList.toggle("far", active);
+          button.classList.toggle("text-red-500", !active);
+          button.classList.toggle("text-gray-500", active);
+        });
+      });
+
+      filterProperties();
     </script>
   </body>
 </html>

@@ -1,20 +1,26 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Automobiles | Click-It</title>
+
     <script src="tailwind.js"></script>
     <script src="icons/all.min.js"></script>
     <link rel="stylesheet" href="icons/all.min.css" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
   </head>
+
   <body class="bg-[#090909] text-white font-['DM'_Sans]">
+    
     <nav
       class="sticky top-0 z-50 bg-[#090909]/95 backdrop-blur-xl border-b border-white/10"
     >
@@ -41,196 +47,476 @@
           <a
             href="login.html"
             class="text-sm text-gray-300 hover:text-white transition"
-            >Log in</a
           >
+            Log in
+          </a>
+
           <a
             href="register.html"
             class="bg-[#ff4500] hover:bg-orange-600 px-5 py-2.5 rounded-full text-sm font-bold transition"
-            >Get Started</a
           >
+            Get Started
+          </a>
         </div>
 
         <button
-          id="mobileMenu"
+          id="mobileMenuButton"
           class="md:hidden text-2xl text-white"
-          aris-label="Open menu"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
         >
           <i class="fa-solid fa-bars"></i>
         </button>
       </div>
 
+      
       <div
         id="mobileMenu"
         class="hidden md:hidden border-t border-white/10 px-5 py-5 space-y-4 bg-[#101010]"
       >
         <a href="index.html" class="block text-gray-300">Home</a>
-        <a href="real-estate.html" class="block text-gray-300">Real estate</a>
+        <a href="real-estate.html" class="block text-gray-300">Real Estate</a>
         <a href="automobiles.html" class="block text-[#ff4500]">Automobiles</a>
         <a href="gadgets.html" class="block text-gray-300">Gadgets</a>
         <a href="about.html" class="block text-gray-300">About</a>
+
         <div class="flex gap-3 pt-2">
-          <a href="login.html" class="border-white/20 px-5 py-2 rounded-full"
-            >Log in</a
+          <a
+            href="login.html"
+            class="border border-white/20 px-5 py-2 rounded-full"
           >
+            Log in
+          </a>
+
           <a
             href="register.html"
             class="bg-[#ff4500] px-5 py-2 rounded-full font-bold"
-            >Get Started</a
           >
+            Get Started
+          </a>
         </div>
       </div>
     </nav>
 
-    <section class="relative min-h-[570px] flex-items-center overflow-hidden">
+    
+    <section class="relative min-h-[570px] flex items-center overflow-hidden">
       <img
         src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=2000"
         alt="Luxury Sport car"
         class="absolute inset-0 w-full h-full object-cover object-center"
       />
-      <div class="absolute inset-0 bg-gredient-to-r from-black via-black/80 to-black/20"></div>
-      <div class="absolute inset-0 bg-gradient-to-r from-[#090909] via-transparent to-black/20"></div>
+
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-black/20"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-[#090909] via-transparent to-black/20"
+      ></div>
 
       <div class="relative z-10 max-w-7xl mx-auto w-full px-5 lg:px-8 py-24">
         <div class="max-w-2xl">
-            <div class="flex-items-center gap-3 mb-6">
-                <span class="w-10 h-[2px] bg-[#ff4500]"></span>
-                <p class="text-[#ff4500 uppercase tracking-[0,3em] text-xs font-bold">The automobile collection</p>
-            </div>
+          <div class="flex items-center gap-3 mb-6">
+            <span class="w-10 h-[2px] bg-[#ff4500]"></span>
 
-            <h1 class="font-['Space_Grotesk'] text-5xl sm:text-6xl lg:text-8xl font-bold leading-[0.98] tracking-tight">
-                FIND YOUR<br>
-                NEXT <span class="text-[#ff4500]">DRIVE</span>
-            </h1>
-
-            <p class="text-gray-300 mt-7 maxa-w-lg leading-7 text-sm sm:text-base">
-                From everyday comfort to extraordinary performance. Discover vehicles that match your lifestyle.
+            <p
+              class="text-[#ff4500] uppercase tracking-[0.3em] text-xs font-bold"
+            >
+              The automobile collection
             </p>
+          </div>
 
-            <div class="flex flex-wrap gap-4 mt-9">
-                <a href="#featured" class="bg-[#ff4500] hover:bg-orange-600 px-7 py-3.5 rounded-full font-bold text-sm transition">
-                 Explore Vehicles <i class="fa-solid fa-arrow-right ml-2"></i>   
-                </a>
-                <a href="#sell" class="border border-white/30 hover:bg-white hover:text-black px-7 py-3.5 rounded-full font-bold text-sm transition">
-                   Sell your Vehicles 
-                </a>
-            </div>
-        </div>
-      </div>
+          <h1
+            class="font-['Space_Grotesk'] text-5xl sm:text-6xl lg:text-8xl font-bold leading-[0.98] tracking-tight"
+          >
+            FIND YOUR<br />
+            NEXT <span class="text-[#ff4500]">DRIVE</span>
+          </h1>
 
+          <p class="text-gray-300 mt-7 max-w-lg leading-7 text-sm sm:text-base">
+            From everyday comfort to extraordinary performance. Discover
+            vehicles that match your lifestyle.
+          </p>
 
-      <div class="absolute bottom-8 right-8 hiddden lg:block text-right">
-        <p class="text-white/50 text-xs tracking-[0.3em] uppercase">Drive something different</p>
-        <p class="text-2xl font-bold font-['Space_Grotesk']">CLICK. DRIVE. OWN</p>
-      </div>
-    </section>
+          <div class="flex flex-wrap gap-4 mt-9">
+            <a
+              href="#featured"
+              class="bg-[#ff4500] hover:bg-orange-600 px-7 py-3.5 rounded-full font-bold text-sm transition"
+            >
+              Explore Vehicles
+              <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
 
-
-    <section class="relative z-20 max-w-7xl mx-auto px-5 lg:px-8 -mt-8">
-        <div class="bg-[#171717] border border-white/10 rounded-2xl p-5 lg:p-6 shadow-2xl">
-          <div class="flex items-center justify-between mb-5">
-            <div>
-                <p class="font-bold text-lg">Find your vehicle</p>
-                <p class="text-gray-500 text-xs mt-1">Search through our automobile collection</p>
-            </div>
-            <i class="fa-solid fa-sliders text-[#ff4500] text-xl"></i>
-          </div>  
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-            <div class="relative">
-                <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gray-500"></i>
-                <input id="searchInput" type="text" placeholder="Search vehicle..."
-                class="w-full bg-[#242424] border border-white/10 rounded-xl pl-11 pr-4 py-4 text-sm ouline-none focus:border-[#ff4500]">
-            </input>
-            </div>
-            <div class="relative">
-                <i class="fa-solid fa-car absolute left-4 top-1/2 -translate-y-1/2 text-gray-500"></i>
-                <select id="typeFilter" class="w-full appearance-none bg-[#242424] border border-white/10 rounded-xl pl-11 pr-4 py-4 text-sm outline-none focus:border-[#ff4500] text-gray-300">
-                  <option value="all">All vehicle types</option>
-                  <option value="suv">SUV</option>
-                  <option value="sedan">Sedan</option>
-                  <option value="coupe">Coupe</option>
-                  <option value="truck">Truck</option>
-                  <option value="sports">Sports</option>  
-                </select>
-            </div>
-
-            <div class="relative">
-                <i class="fa-solid fa-location-dot absolute left-4 top-1/2 -translate-y-1/2 text-gray-500"></i>
-                <select id="typeFiter" class="w-full appearance-none bg-[#242424] border border-white/10 rounded-xl pl-11 pr-4 py-4 text-sm outline-none focus:border-[#ff4500] text-gray-300">
-                  <option value="all">All locations</option>
-                  <option value="lagos">Lagos</option>
-                  <option value="abuja">Abuja</option>
-                  <option value="port harcourt">Port Hacourt</option>  
-                </select>
-            </div>
-
-            <button id="searchButton" class="bg-[#ff4500] hover:bg-orange-600 rounded-xl py-4 font-bold text-sm transition">
-             Search Vehicles <i class="fa-solid fa-arrow-righr ml-2"></i>  
-            </button>
+            <a
+              href="#sell"
+              class="border border-white/30 hover:bg-white hover:text-black px-7 py-3.5 rounded-full font-bold text-sm transition"
+            >
+              Sell your Vehicles
+            </a>
           </div>
         </div>
+      </div>
+
+      <div class="absolute bottom-8 right-8 hidden lg:block text-right">
+        <p class="text-white/50 text-xs tracking-[0.3em] uppercase">
+          Drive something different
+        </p>
+
+        <p class="text-2xl font-bold font-['Space_Grotesk']">
+          CLICK. DRIVE. OWN
+        </p>
+      </div>
     </section>
+
+  
+    <section class="relative z-20 max-w-7xl mx-auto px-5 lg:px-8 -mt-8">
+      <div
+        class="bg-[#171717] border border-white/10 rounded-2xl p-5 lg:p-6 shadow-2xl"
+      >
+        <div class="flex items-center justify-between mb-5">
+          <div>
+            <p class="font-bold text-lg">Find your vehicle</p>
+            <p class="text-gray-500 text-xs mt-1">
+              Search through our automobile collection
+            </p>
+          </div>
+
+          <i class="fa-solid fa-sliders text-[#ff4500] text-xl"></i>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="relative">
+            <i
+              class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gray-500"
+            ></i>
+
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Search vehicle..."
+              class="w-full bg-[#242424] border border-white/10 rounded-xl pl-11 pr-4 py-4 text-sm outline-none focus:border-[#ff4500]"
+            />
+          </div>
+
+          <div class="relative">
+            <i
+              class="fa-solid fa-car absolute left-4 top-1/2 -translate-y-1/2 text-gray-500"
+            ></i>
+
+            <select
+              id="typeFilter"
+              class="w-full appearance-none bg-[#242424] border border-white/10 rounded-xl pl-11 pr-4 py-4 text-sm outline-none focus:border-[#ff4500] text-gray-300"
+            >
+              <option value="all">All vehicle types</option>
+              <option value="suv">SUV</option>
+              <option value="sedan">Sedan</option>
+              <option value="coupe">Coupe</option>
+              <option value="truck">Truck</option>
+              <option value="sports">Sports</option>
+            </select>
+          </div>
+
+          <div class="relative">
+            <i
+              class="fa-solid fa-location-dot absolute left-4 top-1/2 -translate-y-1/2 text-gray-500"
+            ></i>
+
+            <select
+              id="locationFilter"
+              class="w-full appearance-none bg-[#242424] border border-white/10 rounded-xl pl-11 pr-4 py-4 text-sm outline-none focus:border-[#ff4500] text-gray-300"
+            >
+              <option value="all">All locations</option>
+              <option value="lagos">Lagos</option>
+              <option value="abuja">Abuja</option>
+              <option value="port harcourt">Port Harcourt</option>
+            </select>
+          </div>
+
+          <button
+            id="searchButton"
+            class="bg-[#ff4500] hover:bg-orange-600 rounded-xl py-4 font-bold text-sm transition"
+          >
+            Search Vehicles
+            <i class="fa-solid fa-arrow-right ml-2"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    
 
     <section class="max-w-7xl mx-auto px-5 lg:px-8 pt-24 pb-12">
-        <div class="flex flex-wrap items-end justify-between gap-5 mb-8">
-          <div>
-            <p class="text-[#ff4500] text-xs uppercase tracking-[0.25em] font-bold mb-3">Browse by category</p>
-            <h2 class="font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold">What are you looking for?</h2>
-          </div>
-          <p class="text-gray-500 text-sm max-w-sm">Explore different vehicle styles and find the right ride for you.</p>
+      <div class="flex flex-wrap items-end justify-between gap-5 mb-8">
+        <div>
+          <p
+            class="text-[#ff4500] text-xs uppercase tracking-[0.25em] font-bold mb-3"
+          >
+            Browse by category
+          </p>
+
+          <h2 class="font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold">
+            What are you looking for?
+          </h2>
         </div>
 
-        <div class="grid grid-col-2 md:grid-cols-5 gap-4">
-          <button data-category="suv" class="category-tile group relative h-36 sm:h-44 rounded-2xl overflow-hidden text-left border border-white/10">
-           <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="SUV">
-           <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to transparent"></div>
-            <span class="absolute bottom-4 left-4 font-bold text-lg">SUVs <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i></span>
-          </button>
+        <p class="text-gray-500 text-sm max-w-sm">
+          Explore different vehicle styles and find the right ride for you.
+        </p>
+      </div>
 
-          <button data-category="sedan" class="category-tile group relative h-36 sm:h-44 rounded-2xl overflow-hidden text-left border border-white/10">
-            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="Sedan" >
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to transparent"></div>
-            <sapn class="absolute bottom-4 left-4 font-bold text-lg"> Sedans <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i></sapn>
-          </button>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+        <!-- SUV -->
+        <button
+          data-category="suv"
+          class="category-tile group relative h-36 sm:h-44 rounded-2xl overflow-hidden text-left border border-white/10"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600"
+            class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            alt="SUV"
+          />
 
-          <button data-category="coupe" class="category-tile group relative h-36 sm:h-44 rounded-2xl overflow-hidden text-left border border-white/10">
-            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="Coupe">
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
-            <span class="absolute bottom-4 left-4 font-bold text-lg">Coupes <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i></span>
-          </button>
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"
+          ></div>
 
-          <button data-category="truck" class="category-tile group relative h-36 sm:h-44 rounded-2xl overfloe-hidden text-left border border-white/10">
-            <img src="https://images.unsplash.com/photo-1551830820-330a71b99659?w=600" class="absolute inset-0 w-full h-full object-cover group-hover:scla-110 transition duration-500" alt="Truck">
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
-            <spanc class="absolute bottom-4 left-4 font-bold text-lg">Trucks <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i></spanc>
-          </button>
+          <span class="absolute bottom-4 left-4 font-bold text-lg">
+            SUVs
+            <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i>
+          </span>
+        </button>
 
-          <button data-category="sports" class="category-tile group relative h-36 sm:h-44 rounded-2xl overflow-hidden text-left border border-white/10">
-            <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?w=600" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="Sports car">
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
-            <span class="absolute bottom-4 left-4 font-bold text-lg">Sports <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i></span>
-          </button>
-        </div>
+        
+        <button
+          data-category="sedan"
+          class="category-tile group relative h-36 sm:h-44 rounded-2xl overflow-hidden text-left border border-white/10"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600"
+            class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            alt="Sedan"
+          />
+
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"
+          ></div>
+
+          <span class="absolute bottom-4 left-4 font-bold text-lg">
+            Sedans
+            <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i>
+          </span>
+        </button>
+
+        
+        <button
+          data-category="coupe"
+          class="category-tile group relative h-36 sm:h-44 rounded-2xl overflow-hidden text-left border border-white/10"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600"
+            class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            alt="Coupe"
+          />
+
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"
+          ></div>
+
+          <span class="absolute bottom-4 left-4 font-bold text-lg">
+            Coupes
+            <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i>
+          </span>
+        </button>
+
+        
+        <button
+          data-category="truck"
+          class="category-tile group relative h-36 sm:h-44 rounded-2xl overflow-hidden text-left border border-white/10"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1551830820-330a71b99659?w=600"
+            class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            alt="Truck"
+          />
+
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"
+          ></div>
+
+          <span class="absolute bottom-4 left-4 font-bold text-lg">
+            Trucks
+            <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i>
+          </span>
+        </button>
+
+        
+        <button
+          data-category="sports"
+          class="category-tile group relative h-36 sm:h-44 rounded-2xl overflow-hidden text-left border border-white/10"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?w=600"
+            class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            alt="Sports car"
+          />
+
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"
+          ></div>
+
+          <span class="absolute bottom-4 left-4 font-bold text-lg">
+            Sports
+            <i class="fa-solid fa-arrow-right text-[#ff4500] text-sm ml-1"></i>
+          </span>
+        </button>
+      </div>
     </section>
 
+    
     <section id="featured" class="max-w-7xl mx-auto px-5 lg:px-8 py-16">
       <div class="flex flex-wrap items-end justify-between gap-5 mb-8">
         <div>
-          <p class="text-[#ff4500] text-xs uppercase tracking-[0.25em] font-bold mb-3">The collection</p>
-          <h2 class="font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold">Featured rides.</h2>
-          <p class="text-gray-500 text-sm mt-2">Find your next favourite vehicle.</p>
+          <p
+            class="text-[#ff4500] text-xs uppercase tracking-[0.25em] font-bold mb-3"
+          >
+            The collection
+          </p>
+
+          <h2 class="font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold">
+            Featured rides.
+          </h2>
+
+          <p class="text-gray-500 text-sm mt-2">
+            Find your next favourite vehicle.
+          </p>
         </div>
-        <div class="text-sm text-gray-400"><span id="vehicleCount" class="text-white font-bold">15</span> vehicles available</div>
+
+        <div class="text-sm text-gray-400">
+          <span id="vehicleCount" class="text-white font-bold">1</span>
+          vehicles available
+        </div>
       </div>
 
+      
       <div class="flex gap-2 overflow-x-auto pb-4 mb-5">
-        <button data-filter="all" class="filter-btn active-filter whitespace-nowrap ps-5 py-2.5 rounded-full text-sm font-semibold border border-[#ff4500] bg-[#ff4500]">All</button>
-        <button data-filter="suv" class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#ff4500]  hover:text-white">SUVs</button>
-        <button data-filter="sedan" class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#ff4500] hover:text-white">Sedans</button>
-        <button data-filter="coupe" class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#ff4500] hover:text-white ">Coupes</button>
-        <button data-filter="truck" class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#4500] hover:text-white">Trucks</button>
-        <button date-filter="sports" class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#ff4500] hover:text-white">Sports</button>
+        <button
+          data-filter="all"
+          class="filter-btn active-filter whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-[#ff4500] bg-[#ff4500]"
+        >
+          All
+        </button>
+
+        <button
+          data-filter="suv"
+          class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#ff4500] hover:text-white"
+        >
+          SUVs
+        </button>
+
+        <button
+          data-filter="sedan"
+          class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#ff4500] hover:text-white"
+        >
+          Sedans
+        </button>
+
+        <button
+          data-filter="coupe"
+          class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#ff4500] hover:text-white"
+        >
+          Coupes
+        </button>
+
+        <button
+          data-filter="truck"
+          class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#ff4500] hover:text-white"
+        >
+          Trucks
+        </button>
+
+        <button
+          data-filter="sports"
+          class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold border border-white/10 text-gray-400 hover:border-[#ff4500] hover:text-white"
+        >
+          Sports
+        </button>
+      </div>
+
+      
+      <div
+        id="vehicleGrid"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+      >
+      <article class="vehicle-card group bg-[#151515] border border-white/10 rounded-2xl overflow-hidden hover:border-[#ff4500]/60 transition" data-type="suv" data-location="lagos" data-name="Mercedes Benz GLE 450">
+        <div class="relative h-56 overflow-hidden">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtPNnDLYB73TjvrLKnea7qtMvuEWuDc3-NvYLmDryAAw&s=10" alt="Mercedes GLE 450" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-[#ff4500] text-xs font-bold px-3 py-1.5 rounded-full">FEATURED</span>
+          <button class="favorite-btn absolute top-4 right-4 bg-black/60 backdrop-blur p-3 rounded-full hover:text-[#ff4500] transition" aria-label="Add to favourites"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="p-5">
+          <div class="flex justify-between items-center text-xs text-gray-500 mb-3"><span>SUV</span><span><i class="fa-solid fa-location-dot text-[#ff4500] mr-1"></i>Lagos</span></div>
+          <h3 class="text-xl font-bold">Mercedes-Benz GLE 450</h3>
+          <p class="text-gray-500 text-sm mt-2">2022 · Automatic · Petrol</p>
+          <div class="border-t border-white/10 mt-5 pt-4 flex items-center justify-between">
+            <p class="text-[#ff4500] text-xl font-bold">₦85,000,000</p>
+            <a href="login.html" class="text-sm font-semibold hover:text-[#ff4500]">View details <i class="fa-solid fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+      </article>  
+
+        <article class="vehicle-card group bg-[#15151] border border-white/10 rounded-2xl overflow-hidden hover:border-[#ff4500]/60 transition" data-type="suv" data-location="abuja" data-name="Range Rover Sport">
+          <div class="relative h-56 overflow-hidden">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKkAmp9ZiUHaPleeHyYi_oLvCAhC-Fhp-6CGgg19XIbw&s" alt="Range Rover Sport" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <button class="favourite-btn absolute top-4 right-4 bg-black/60 backdrop-blur p-3 rounded-full hover:text-[#ff4500] transition" aria-label="Add to favourites"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="p-5">
+            <div class="flex justify-between items-center text-xs text-gray-500 mb-3"><span>SUV</span><span><i class="fa-solid fa-location-dot text-[#ff4500] mr-1"></i>Abuja</span></div>
+            <h3 class="text-xl font-bold">Range Rover Sport</h3>
+            <P class="text-gray-500 text-sm mt-2">2021  Automatic Petrol</P>
+            <div class="border-t border-white/10 mt-5 pt-4 flex items-center justify-between">
+              <p class="text-[#ff4500] text-xl font-bold">₦95,000,000</p>
+              <a href="login.html" class="text-sm font-semibold hover:text-[#ff4500]">View  <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="vehicle-card group bg-[#151515] border border-white/10 rounded-2xl overflow-hidden hover:border-[#ff4500]/60 transition" data-type="suv" data-location="lagos" data-name="BMW X5">
+         <div class="relative h-56 overflow-hidden">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmBQ_u1x9bK2LbcKlm22rzPi8G0eSCxLMqhEstyKRSAQ&s=10" alt="BMW X5" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <button class="favorite-btn absolute top-4 right-4 bg-black/60 backdrop-blur p-3 rounded-full hover:text-[#ff4500] transition" aria-label="Add to favourites"><i class="fa-regular fa-heart"></i></button>
+          
+        </div> 
+        <div class="p-5">
+          <div class="flex justify-between items-center text-xs text-gray-500 mb-3"><span>SUV</span><span><i class="fa-solid fa-location-dot text-[#ff4500] mr-1"></i>Lagos</span></div>
+          <h3 class="text-xl font-bold">BMW X5</h3>
+          <p class="text-gray-500 text-sm mt-2">2020 . Automatic . Petrol</p>
+          <div class="border-t border-white/10 mt-5 pt-4 flex items-center justify-between">
+            <p class="text-[#ff4500] text-xl font-bold">₦68,000,000</p>
+            <a href="login.html" class="text-sm font-semibold hover:text-[#ff4500]">View details <i class="fa-solid fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+        </article>
+
+       <article class="vehicle-card group bg-[#151515] border border-white/10 rounded-2xl overflow-hidden hover:border-[#ff4500]/60 transition" data-type="sedan" data-location="lagos" data-name="Toyota Camry XSE">
+        <div class="relative h-56 overflow-hidden">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAie6tL35u8KZaQweudWoY1XHsLs9nO3FH208qdOJdow&s=10" alt="Toyota Camry XSE" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <button class="favorite-btn absolute  top-4 right-4 bg-black/60 backdrop-blur p-3 rounded-full hover:text-[#ff4500] transition" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="p-5">
+          <div class="flex justify-between items-center text-xs text-gray-500 mb-3"><span>SEDAN</span><span><i class="fa-solid fa-location-dot"></i>Lagos</span></div>
+          <h3 class="text-xl font-bold">Toyota Camry XSE</h3>
+          <p class="text-gray-500 text-sm mt-2">2022 . Automatic . Petrol</p>
+          <div class="border-t border-white/10 mt-5 pt-4 flex items-center justify-between">
+            <P class="text-[#ff4500] text-xl font-bold">₦42,000,000</P>
+            <a href="login.html" class="text-sm font-semibold hover:text-[#ff4500]">Veiw details <i class="fa-solid fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+       </article>
+
       </div>
     </section>
+
+    
   </body>
 </html>
+

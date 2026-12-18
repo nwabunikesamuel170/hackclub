@@ -1096,13 +1096,37 @@
               <a
                 href="login.html"
                 class="text-sm font-semibold hover:text-[#ff4500]"
-                >View details <i class="fa-solid fa-arrow ml-1"></i
+                >View details <i class="fa-solid fa-arrow-right ml-1"></i
               ></a>
             </div>
           </div>
         </article>
       </div>
-      
+
+      <div id="noResults" class="hidden text-center py-20">
+        <i class="fa-solid fa-car-side text-5xl text-gray-700 mb-5"></i>
+        <h3 class="text-2xl font-bold">No vehicles found</h3>
+        <p class="text-gray-500 mt-2">Trying changing your search ot filters.</p>
+        <button id="resetFilters" class="mt-6 bg-[#ff4500] px-6 py-3 rounded-full font-bold text-sm">Reset Filters</button>
+      </div>
     </section>
+
+    <section id="sell" class="max-w-7xl mx-auto px-5 lg:px-8 py-16">
+      <div class="relative rounded-3xl overflow-hidden bg-[#181818] border border-white/10">
+        <div class="absolute inset-0">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600" alt="" class="w-full h-full object-cover opacity-20">
+          <div class="absolute inset-0 bg-gradient-to-r from-black via-black/80 to transparent"></div>
+        </div>   
+        <div class="relaitve z-10 p-8 sm:p-12 lg:p-16 max-w-2xl">
+          <p class="text-[#ff4500] text-xs font-bold tracking-[0.25em] uppercase mb-4">Your vehicle deserves attention</p>
+          <h2 class="font-['Space_Grotesk'] text-3xl sm:text-5xl font-bold leading-tight">READY TO SELL YOUR RIDES?</h2>
+          <p class="text-gray-400 mt-5 leading-7">Put your vehicle in front of people who are looking for their next drive. Create an account and get started.</p>
+          <a href="register.html" class="inline-flex items-center gap-3 mt-8 bg-[#ff4500] hover:bg-orange-600 px-7 py-4 rounded-full font-bold text-sm transition">
+            List your Vehicle <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+    
   </body>
 </html>

@@ -1214,7 +1214,7 @@
               <a
                 href="#"
                 aria-label="X"
-                class="w-10 h-10 rounded-full bg-[#1c1c1c] flex item-center justify-center hover:bg-[#ff4500] transition"
+                class="w-10 h-10 rounded-full bg-[#1c1c1c] flex items-center justify-center hover:bg-[#ff4500] transition"
                 ><i class="fa-brands fa-x-twitter"></i
               ></a>
             </div>
@@ -1230,100 +1230,196 @@
     </footer>
 
 
-    <script>
-      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
-      const mobileMenu = document.getElementById("mobileMenu");
+<script>
+  
+  const mobileMenuBtn = document.getElementById("mobileMenuButton");
+  const mobileMenu = document.getElementById("mobileMenu");
 
-      mobileMenuBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
-        mobileMenu.innerHTML = mobileMenu.classList.contains("hidden")
-          ? '<i class="fa-solid fa-bars"></i>'
-          : '<i class="fa-solid fa-xmark"></i>';
-      });
+  if (mobileMenuBtn && mobileMenu) {
+    mobileMenuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
 
-      const searchInput = document.getElementById("searchInput");
-      const typeFilter = document.getElementById("typeFilter");
-      const locationFilter = document.getElementById("locationFilter");
-      const searchButton = document.getElementById("searchButton");
-      const vehicleCards = [...document.querySelectorAll(".vehicle-card")];
-      const filterButtons = [...document.querySelectorAll(".filter-card")];
-      const categoryTiles = [...documnet.querySelectorAll(".category-tile")];
-      const vehicleCount = document.getElementById("vehicleCount");
-      const noResults = document.getElementById("noResults");
+      const isOpen = !mobileMenu.classList.contains("hidden");
+      mobileMenuBtn.setAttribute("aria-expanded", isOpen);
 
-      let activeCategory = "all";
+      mobileMenuBtn.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+  }
 
-      function filterVehicles() {
-        const searchTerm = searchInput.value.toLowerCase().trim();
-        const selectedType = typeFilter.value;
-        const selectedLocation = locationFilter.value;
+  
+  const searchInput = document.getElementById("searchInput");
+  const typeFilter = document.getElementById("typeFilter");
+  const locationFilter = document.getElementById("locationFilter");
+  const searchButton = document.getElementById("searchButton");
 
-        let visibleCount = 0;
+  const vehicleCards = [...document.querySelectorAll(".vehicle-card")];
+  const filterButtons = [...document.querySelectorAll(".filter-btn")];
+  const categoryTiles = [...document.querySelectorAll(".category-tile")];
 
-        vehicleCards.forEach(cars => {
-          const name = card.dataset.name.toLowerCase();
-          const type = card.dataset.type.toLowerCase();
-          const location = card.dataset.location.toLowerCase();
+  const vehicleCount = document.getElementById("vehicleCount");
+  const noResults = document.getElementById("noResults");
+  const resetFilters = document.getElementById("resetFilters");
 
-          const matchesSearch = name.includes(searchTerm);
-          const matchesType = selectedType === "all" || selectedType;
-          const matchesLocation = selectedLocation === "all" || location === selectedLocation;
-          const matchesCategory = activeCategory === "all" || type === activeCategory;
+  let activeCategory = "all";
 
-          const isVisible = matchesSearch && matchesType && matchesLocation && matchesCategory;
+  
+  function updateFilterButtons(category) {
+    filterButtons.forEach(button => {
+      const isActive = button.dataset.filter === category;
 
-          card.classList.toggle("hidden", !isVisible);
+      button.classList.toggle("bg-[#ff4500]", isActive);
+      button.classList.toggle("border-[#ff4500]", isActive);
+      button.classList.toggle("text-white", isActive);
 
-          if (isVisible) visibleCount++;
-        });
+      button.classList.toggle("text-gray-400", !isActive);
+      button.classList.toggle("border-white/10", !isActive);
+    });
+  }
 
-        vehicleCount.textContent = visibleCount;
-        noResults.classList.toggle("hidden", visibleCount !== 0);
+  
+  function filterVehicles() {
+    const searchTerm = searchInput.value.toLowerCase().trim();
+    const selectedType = typeFilter.value.toLowerCase();
+    const selectedLocation = locationFilter.value.toLowerCase();
+
+    let visibleCount = 0;
+
+    vehicleCards.forEach(card => {
+      const name = (card.dataset.name || "").toLowerCase();
+      const type = (card.dataset.type || "").toLowerCase();
+      const location = (card.dataset.location || "").toLowerCase();
+
+      
+      const searchableText = card.innerText.toLowerCase();
+
+      const matchesSearch =
+        searchableText.includes(searchTerm) ||
+        name.includes(searchTerm) ||
+        type.includes(searchTerm) ||
+        location.includes(searchTerm);
+
+      const matchesType =
+        selectedType === "all" || type === selectedType;
+
+      const matchesLocation =
+        selectedLocation === "all" || location === selectedLocation;
+
+      const matchesCategory =
+        activeCategory === "all" || type === activeCategory;
+
+      const shouldShow =
+        matchesSearch &&
+        matchesType &&
+        matchesLocation &&
+        matchesCategory;
+
+      card.classList.toggle("hidden", !shouldShow);
+
+      if (shouldShow) {
+        visibleCount++;
       }
+    });
 
-      function setCategory(category) {
-        activeCategory = category;
-        typeFilter.value ="all";
+    vehicleCount.textContent = visibleCount;
 
-        filterButtons.forEach(button => {
-          const isActive = button.dataset.filter === category;
-          button.classList.toggle("bg-[#ff4500]", isActive);
-          button.classList.toggle("border-[#ff4500]", isActive);
-          button.classList.toggle("text-white", isActive);
-          button.classList.toggle("text-gray-400", !isActive);
-        });
+    if (noResults) {
+      noResults.classList.toggle("hidden", visibleCount !== 0);
+    }
+  }
 
-        filterVehicles();
-        document.getElementById("featured").scrollIntoView({ behavior: "smooth" });
-      }
+  
+  function setCategory(category) {
+    activeCategory = category;
+    typeFilter.value = "all";
 
-      filterButtons.forEach(button => {
-        button.addEventListener("click", () => {
-          setCategory(button.dataset.filter);
-        });
+    updateFilterButtons(category);
+    filterVehicles();
+
+    document.getElementById("featured").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+
+  
+  filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      setCategory(button.dataset.filter);
+    });
+  });
+
+  
+  categoryTiles.forEach(tile => {
+    tile.addEventListener("click", () => {
+      setCategory(tile.dataset.category);
+    });
+  });
+
+  
+  searchInput.addEventListener("input", () => {
+    filterVehicles();
+  });
+
+  
+  typeFilter.addEventListener("change", () => {
+    activeCategory = "all";
+    updateFilterButtons("all");
+    filterVehicles();
+  });
+
+  
+  locationFilter.addEventListener("change", filterVehicles);
+
+  
+  searchButton.addEventListener("click", () => {
+    filterVehicles();
+
+    document.getElementById("featured").scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+
+
+  searchInput.addEventListener("keydown", event => {
+    if (event.key === "Enter") {
+      filterVehicles();
+
+      document.getElementById("featured").scrollIntoView({
+        behavior: "smooth"
       });
+    }
+  });
 
-      categoryTiles.forEach(tile => {
-        tile.addEventListener("click", () => {
-          setCategory(tile.dataset.category);
-        });
-      });
+  
+  if (resetFilters) {
+    resetFilters.addEventListener("click", () => {
+      searchInput.value = "";
+      typeFilter.value = "all";
+      locationFilter.value = "all";
 
-      sarchInput.addEventListener("input", filterVehicles);
+      activeCategory = "all";
+      updateFilterButtons("all");
+      filterVehicles();
+    });
+  }
 
-      typeFilter.addEventListener("change", () => {
-        activeCategory = "all";
-        filterButtons.forEach(button => {
-          const isActive = button.dataset.filter === "all";
-          button.classList.toggle("bg-[#ff45500]", isActive);
-          button.classList.toggle("border-[#ff4500]", isActive);
-          button.classList.toggle("text-white", isActive);
-          button.classList.toggle("text-gray-400", !isActive);
-        });
-        filterVehicles();
-      });
+  
+  document.querySelectorAll(".favorite-btn").forEach(button => {
+    button.addEventListener("click", () => {
+      const icon = button.querySelector("i");
 
-      locationFilter
-    </script>
+      icon.classList.toggle("fa-regular");
+      icon.classList.toggle("fa-solid");
+
+      button.classList.toggle("text-[#ff4500]");
+    });
+  });
+
+  
+  filterVehicles();
+</script>
+
+    
   </body>
 </html>

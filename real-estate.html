@@ -235,7 +235,7 @@
 
         <button
           class="category-card group relative rounded-xl overflow-hidden h-40 text-left"
-          data-category="Houses"
+          data-category="House"
         >
           <img
             src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600"
@@ -280,7 +280,7 @@
       </div>
     </section>
 
-    <section id="properties class=bg-white py-16">
+    <section id="properties" class="bg-white py-16">
       <div class="max-w-7xl mx-auto px-5">
         <div
           class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-9"
@@ -464,7 +464,7 @@
             class="property-card bg-white border border-gray-100 rounded-2xl overflow-hidden hover:shadow-xl transition"
             data-type="Shortlet"
             data-category="Apartment"
-            dat-location="Victoria Island Lagos"
+            data-location="Victoria Island Lagos"
           >
             <div class="relative h-56 overflow-hidden">
               <img
@@ -692,144 +692,205 @@
       </div>
     </footer>
 
-    <script>
-      const menuBtn = document.getElementById("menuBtn");
-      const mobileMenu = document.getElementById("mobileMenu");
+   
+<script>
+  
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
 
-      menuBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
-        menuBtn.innerHTML = mobileMenu.classList.contains("hidden")
-          ? '<i class="fas fa-bars"></i>'
-          : '<i class="fas fa-times"></i>';
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+
+      menuBtn.innerHTML = mobileMenu.classList.contains("hidden")
+        ? '<i class="fas fa-bars"></i>'
+        : '<i class="fas fa-times"></i>';
+    });
+  }
+
+  
+  const cards = [...document.querySelectorAll(".property-card")];
+  const typeButtons = [...document.querySelectorAll(".property-type")];
+  const categoryButtons = [...document.querySelectorAll(".category-card")];
+
+  const locationInput = document.getElementById("locationInput");
+  const categoryInput = document.getElementById("propertyCategory");
+  const maxPriceInput = document.getElementById("maxPrice");
+  const sortInput = document.getElementById("sortProperties");
+
+  const resultCount = document.getElementById("resultCount");
+  const emptyState = document.getElementById("emptyState");
+  const propertyGrid = document.getElementById("propertyGrid");
+
+  const searchForm = document.getElementById("propertySearch");
+
+  let selectedType = "All";
+
+  
+  function filterProperties() {
+    const location = locationInput.value.trim().toLowerCase();
+    const category = categoryInput.value;
+    const maxPrice = Number(maxPriceInput.value);
+
+    let visibleCards = cards.filter(card => {
+      const cardType = (card.dataset.type || "").trim();
+      const cardCategory = (card.dataset.category || "").trim();
+      const cardLocation = (card.dataset.location || "").toLowerCase();
+      const cardPrice = Number(card.dataset.price || 0);
+
+      const searchableText = card.innerText.toLowerCase();
+
+      const matchesSearch =
+        location === "" ||
+        cardLocation.includes(location) ||
+        searchableText.includes(location);
+
+      const matchesType =
+        selectedType === "All" || cardType === selectedType;
+
+      const matchesCategory =
+        category === "All" || cardCategory === category;
+
+      const matchesPrice =
+        maxPrice === 0 || cardPrice <= maxPrice;
+
+      return (
+        matchesSearch &&
+        matchesType &&
+        matchesCategory &&
+        matchesPrice
+      );
+    });
+
+    
+    if (sortInput.value === "low") {
+      visibleCards.sort(
+        (a, b) =>
+          Number(a.dataset.price || 0) -
+          Number(b.dataset.price || 0)
+      );
+    } else if (sortInput.value === "high") {
+      visibleCards.sort(
+        (a, b) =>
+          Number(b.dataset.price || 0) -
+          Number(a.dataset.price || 0)
+      );
+    }
+
+    
+    cards.forEach(card => {
+      card.classList.add("hidden");
+    });
+
+    visibleCards.forEach(card => {
+      card.classList.remove("hidden");
+      propertyGrid.appendChild(card);
+    });
+
+    
+    resultCount.textContent =
+      `Showing ${visibleCards.length} of ${cards.length} properties`;
+
+    
+    emptyState.classList.toggle(
+      "hidden",
+      visibleCards.length !== 0
+    );
+  }
+
+  
+  searchForm.addEventListener("submit", event => {
+    event.preventDefault();
+    filterProperties();
+
+    document.getElementById("properties").scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+
+  
+  locationInput.addEventListener("input", filterProperties);
+
+  
+  typeButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      selectedType = button.dataset.type;
+
+      typeButtons.forEach(item => {
+        item.classList.remove("bg-orange-600", "text-white");
+        item.classList.add("bg-gray-100");
       });
 
-      const cards = [...document.querySelectorAll(".property-card")];
-      const typeButtons = document.querySelectorsAll(".property-type");
-      const categoryButtons = document.querySelectorAll(".category-card");
-
-      const locationInput = document.getElementById("locationInput");
-      const categoryInput = document.getElementById("propertyCategory");
-      const maxPriceInput = document.getElementById("maxPrice");
-      const sortInput = document.getElementById("sortProperties");
-      const resultCount = document.getElementById("resultCount");
-      const emptyState = document.getElementById("emptyState");
-      const propertyGrid = document.getElementById("propertyGrid");
-
-      let selectedType = "All";
-
-      function filterProperties() {
-        const location = locationInput.value.trim().lowerCase();
-        const category = categoryInput.value;
-        const maxPrice = Number(maxPrice.value);
-
-        let visibleCards = cards.filter((card) => {
-          const matchesType =
-            selectedType === "All" || card.dataset.type === selectedType;
-          const matchesLocation = card.dataset.location
-            .toLowerCase()
-            .includes(location);
-          const matchesCategory =
-            category === "All" || card.datset.category === category;
-          const matchesPrice =
-            maxPrice === 0 || Number(card.dataset.price) <= maxPrice;
-
-          return (
-            matchesType && matchesLocation && matchesCategory && matchesPrice
-          );
-        });
-
-        if (sortInput.value === "low") {
-          visibleCards.sort(
-            (a, b) => Number(a.dataset.pricee) - Number(b.dataser.price),
-          );
-        } else if (sortInput.value === "high") {
-          visibleCards.sort(
-            (a, b) => Number(b.dataset.price) - Number(a.dataset.price),
-          );
-        }
-
-        cards.forEach((card) => card.classList.add("hidden"));
-        visibleCards.forEach((card) => {
-          card.classList.remove("hidden");
-          propertyGrid.appendChild(card);
-        });
-
-        resultCount.textContent = `Showing ${visibleCards.length} of ${cards.length} properties`;
-        emptyState.classList.toggle("hidden", visilbleCards.length !== 0);
-      }
-
-      document
-        .getElementById("propertySearch")
-        .addEveentListener("submit", (event) => {
-          event.preventDefault();
-          filterProperties();
-          document
-            .getElementById("properties")
-            .scrollIntoView({ behavior: "smooth" });
-        });
-
-      typeButtons.forEach((button) => {
-        button.addEventLIstener("click", () => {
-          selectedType = button.dataset.type;
-
-          typeButtons.forEach((item) => {
-            item.classList.remove("bg-orange-600", "text-white");
-            item.classList.add("bg-gray-100");
-          });
-
-          button.classList.add("bg-orange-600", "text-white");
-          button.classList.add("bg-gray-100");
-
-          filterProperties();
-
-        });
-      });
-
-      categoryButtons.forEach(button => {
-        button.addEventListener("click", () => {
-          categoryInput.value = button.dataset.category;
-          filterProperties();
-          document.getElementById("properties").scrollIntoView({ behavior: "smooth"});
-        });
-      });
-      [categoryInput, maxPriceInput, sortInput].forEach(input => {
-        input.addEventListener("change", filterProperties);
-      });
-
-      function clearFilters() {
-        locationInput.value = "";
-        categoryInput.value = "All";
-        maxPriceInput.value = "0";
-        sortInput.value = "featured";
-        selectedType = "All";
-
-        typeButtons.forEach(button => {
-          button.classList.remove("bg-orange-600", "text-white");
-          button.classList.add("bg-gray-100");
-        });
-
-        typeButtons[0].classList.add("bg-orange-600", "text-white");
-        typeButtons[0].classList.remove("bg-gray-100");
-
-        filterProperties();
-      }
-
-      document.getElementById("clearFilters").addEventListener("click", clearFilters);
-      document.getElementById("emptyClear").addEventListener("click", clearFilters);
-
-      document.querySelectorAll(".favorite").forEach(button => {
-        button.addEventListener("click", () => {
-          const icon = button.querySelector("i");
-          const active = icon.classList.contains("fas");
-
-          icon.classList.toggle("fas", !active);
-          icon.classList.toggle("far", active);
-          button.classList.toggle("text-red-500", !active);
-          button.classList.toggle("text-gray-500", active);
-        });
-      });
+      button.classList.add("bg-orange-600", "text-white");
+      button.classList.remove("bg-gray-100");
 
       filterProperties();
-    </script>
+    });
+  });
+
+  
+  categoryButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      categoryInput.value = button.dataset.category;
+      filterProperties();
+
+      document.getElementById("properties").scrollIntoView({
+        behavior: "smooth"
+      });
+    });
+  });
+
+  
+  [categoryInput, maxPriceInput, sortInput].forEach(input => {
+    input.addEventListener("change", filterProperties);
+  });
+
+  
+  function clearFilters() {
+    locationInput.value = "";
+    categoryInput.value = "All";
+    maxPriceInput.value = "0";
+    sortInput.value = "featured";
+    selectedType = "All";
+
+    typeButtons.forEach(button => {
+      button.classList.remove("bg-orange-600", "text-white");
+      button.classList.add("bg-gray-100");
+    });
+
+    if (typeButtons.length > 0) {
+      typeButtons[0].classList.add("bg-orange-600", "text-white");
+      typeButtons[0].classList.remove("bg-gray-100");
+    }
+
+    filterProperties();
+  }
+
+  document.getElementById("clearFilters")
+    .addEventListener("click", clearFilters);
+
+  document.getElementById("emptyClear")
+    .addEventListener("click", clearFilters);
+
+  
+  document.querySelectorAll(".favourite, .favorite").forEach(button => {
+    button.addEventListener("click", () => {
+      const icon = button.querySelector("i");
+      if (!icon) return;
+
+      const active = icon.classList.contains("fas");
+
+      icon.classList.toggle("fas", !active);
+      icon.classList.toggle("far", active);
+
+      button.classList.toggle("text-red-500", !active);
+      button.classList.toggle("text-gray-500", active);
+    });
+  });
+
+  
+  filterProperties();
+</script>
+
   </body>
 </html>

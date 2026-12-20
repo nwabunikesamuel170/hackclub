@@ -1,50 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gadgets | Click-It</title>
     <script src="tailwind.js"></script>
     <script src="icons/all.min.js"></script>
-    <link rel="stylesheet" href="icons/all.min.css">
-</head>
-<body class="bg-white text-gray-900">
-
+    <link rel="stylesheet" href="icons/all.min.css" />
+  </head>
+  <body class="bg-white text-gray-900">
     <nav class="sticky top-0 z-50 border-b border-gray-200 bg-white">
-        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+      <div
+        class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4"
+      >
+        <a href="index.html" class="flex items-center gap-2">
+          <img src="logo.png" alt="Click-It" class="h-10 w-auto" />
+          <span class="text-xl font-black"
+            >CLICK<span class="text-[#f04608]"> -IT</span></span
+          >
+        </a>
 
-            <a href="index.html" class="flex items-center gap-2">
-                <img src="logo.png" alt="Click-It" class="h-10 w-auto">
-                <span class="text-xl font-black">CLICK<span class="text-[#f04608]"> -IT</span>
-            </a>
+        <div class="hidden items-center gap-8 text-sm font-semibold md:flex">
+          <a href="index.html" class="text-gray-600 hover:text-[#f04608]"
+            >Home</a
+          >
+          <a href="real-estate.html" class="text-gray-600 hover:text-[#f04608]"
+            >Real Estate</a
+          >
+          <a href="automobiles.html" class="text-gray-600 hover:text-[#f04608]"
+            >Automobiles</a
+          >
+          <a href="gadgets.html" class="text-[#f04608]">Gadgets</a>
+          <a href="login.html" class="text-gray-600 hover:text-[#f04608]"
+            >Login</a
+          >
+        </div>
 
-            <div class="hidden items-center gap-8 text-sm font-semibold md:flex">
-                <a href="index.html" class="text-gray-600 hover:text-[#f04608]">Home</a>
-                <a href="real-estate.html" class="text-gray-600 hover:text-[#f04608]">Real Estate</a>
-                <a href="automobiles.html" class="text-gray-600 hover:text-[#f04608]">Automobiles</a>
-                <a href="gadgets.html" class="text-[#f04608]">Gadgets</a>
-                <a href="login.html" class="text-gray-600 hover:text-[#f04608]">Login</a>
-            </div>
+        <a
+          href="register.html"
+          class="hidden rounded-md bg-[#f04608] px-5 py-3 text-sm font-bold text-white hover:bg-orange-700 md:block"
+        >
+          Start Selling
+        </a>
 
-            <a href="register.html" class="hidden rounded-md bg-[#f04608] px-5 py-3 text-sm font-bold text-white hover:bg-orange-700 md:block">
-                Start Selling
-            </a>
+        <button
+          id="mobileMenuButton"
+          class="text-xl md:hidden"
+          aria-label="Open menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
 
-            <button id="mobileMenuButton" class="text-xl md:hidden" aria-label="Open menu">
-                <i class="fa-solid fa-bars"></i>
+      <div
+        id="mobileMenu"
+        class="hidden border-t border-gray-200 bg-white px-5 py-5 md:hidden"
+      >
+        <div class="flex flex-col gap-4 text-sm font-semibold">
+          <a href="index.html">Home</a>
+          <a href="real-estate.html">Real Estate</a>
+          <a href="automobiles.html">Automobiles</a>
+          <a href="gadgets.html" class="text-[#f04608]">Gadgets</a>
+          <a href="login.html">Login</a>
+          <a href="register.html">Start Selling</a>
+        </div>
+      </div>
+    </nav>
+
+    <section class="border-b border-gray-200 bg-gray-50">
+      <div
+        class="mx-auto grid max-w-7xl items-center gap-8 px-5 py-12 md:grid-cols-2 md:py-16"
+      >
+        <div>
+          <h1 class="mt-4 text-9xl font-black leading-tight sm:text-5xl">
+            Gadgets & Electronics
+          </h1>
+
+          <p class="mt-5 max-w-lg text-base leading-7 text-gray-600">
+            Find the latest and greatest smartphones, laptops, tablets, gaming
+            equipment and accessories. Browse listings and discover your next
+            device.
+          </p>
+
+          <a href="#products" class="mt-7 inline-block rounded-md bg-[#f04608] px-7 py-3.5 text-sm font-bold text-white hover:bg-orange-700">
+            Browse gadgets <i class="fa-solid fa-arrow-right ml-2"></i>
+          </a>
+        </div>
+
+        <div class="hidden md:block">
+            <img
+            src="https://th.bing.com/th/id/OIP.FYZx0bjRwsh5xR05JzGVXQHaEO?w=311&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+            alt="Electronics and Gadgets"
+            class="h-75 w-full rounded-lg object-cover"
+            >
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-5py-12">
+
+        <div class="mb-7">
+            <h2 class="text-2xl font-black">Shop by categpry</h2>
+            <p class="mt-2 text-sm text-gray-500">
+                Browse gadgets by the type of product you are looking for.
+            </p>
+        </div>
+
+        <div class="grid gris-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+
+            <button data-category="Phones" class="category-tile flex items-center gap-3 roundeed-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]">
+             <i class="fa-solid fa-mobile-screen-button text-2xl text-[#f04608]"></i>
+             <span class="font-bold">Phones</span>   
+            </button>
+
+            <button data-category="Laptops" class="catrgory-tile flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]">
+             <i class="fa-solid fa-laptop text-2xl"></i>   
             </button>
         </div>
+    </section>
 
-        <div id="mobileMenu" class="hidden border-t border-gray-200 bg-white px-5 py-5 md:hidden">
-            <div class="flex flex-col gap-4 text-sm font-semibold">
-                <a href="index.html">Home</a>
-                <a href="real-estate.html">Real Estate</a>
-                <a href="automobiles.html">Automobiles</a>
-                <a href="gadgets.html" class="text-[#f04608]">Gadgets</a>
-                <a href="login.html">Login</a>
-                <a href="register.html">Start Selling</a>
-            </div>
-        </div>
-    </nav>    
-</body>
+
+  </body>
 </html>

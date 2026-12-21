@@ -82,62 +82,150 @@
             device.
           </p>
 
-          <a href="#products" class="mt-7 inline-block rounded-md bg-[#f04608] px-7 py-3.5 text-sm font-bold text-white hover:bg-orange-700">
+          <a
+            href="#products"
+            class="mt-7 inline-block rounded-md bg-[#f04608] px-7 py-3.5 text-sm font-bold text-white hover:bg-orange-700"
+          >
             Browse gadgets <i class="fa-solid fa-arrow-right ml-2"></i>
           </a>
         </div>
 
         <div class="hidden md:block">
-            <img
+          <img
             src="https://th.bing.com/th/id/OIP.FYZx0bjRwsh5xR05JzGVXQHaEO?w=311&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
             alt="Electronics and Gadgets"
             class="h-75 w-full rounded-lg object-cover"
-            >
+          />
         </div>
       </div>
     </section>
 
     <section class="mx-auto max-w-7xl px-5py-12">
+      <div class="mb-7">
+        <h2 class="text-2xl font-black">Shop by category</h2>
+        <p class="mt-2 text-sm text-gray-500">
+          Browse gadgets by the type of product you are looking for.
+        </p>
+      </div>
 
-        <div class="mb-7">
-            <h2 class="text-2xl font-black">Shop by categpry</h2>
-            <p class="mt-2 text-sm text-gray-500">
-                Browse gadgets by the type of product you are looking for.
-            </p>
-        </div>
+      <div class="grid gris-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+        <button
+          data-category="Phones"
+          class="category-tile flex items-center gap-3 roundeed-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]"
+        >
+          <i
+            class="fa-solid fa-mobile-screen-button text-2xl text-[#f04608]"
+          ></i>
+          <span class="font-bold">Phones</span>
+        </button>
 
-        <div class="grid gris-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+        <button
+          data-category="Laptops"
+          class="catrgory-tile flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]"
+        >
+          <i class="fa-solid fa-laptop text-2xl text-[#f04608]"></i>
+          <span class="font-bold">Laptops</span>
+        </button>
 
-            <button data-category="Phones" class="category-tile flex items-center gap-3 roundeed-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]">
-             <i class="fa-solid fa-mobile-screen-button text-2xl text-[#f04608]"></i>
-             <span class="font-bold">Phones</span>   
-            </button>
+        <button
+          data-category="Tablets"
+          class="category-tile flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]"
+        >
+          <i
+            class="fa-solid fa-tablet-screen-button text-2xl text-[#f04608]"
+          ></i>
+          <span class="font-bold">Tablets</span>
+        </button>
 
-            <button data-category="Laptops" class="catrgory-tile flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]">
-             <i class="fa-solid fa-laptop text-2xl text-[#f04608]"></i>
-             <span class="font-bold">Laptops</span>   
-            </button>
+        <button
+          data-category="Gaming"
+          class="category-tile flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]"
+        >
+          <i class="fa-solid fa-gamepad text-2xl text-[#f04608]"></i>
+          <span class="font-bold">Gaming</span>
+        </button>
 
-            <button data-category="Tablets" class="category-tile flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]">
-                <i class="fa-solid fa-tablet-screen-button  text-2xl text-[#f04608]"></i>
-                <span class="font-bold">Tablets</span>
-            </button>
-
-            <button data-category="Gaming" class="category-tile flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]">
-              <i fa-solid fa-gamepad text-2xl text-[#f04608]></i>
-              <span class="font-bold">Gaming</span>  
-            </button>
-            
-            <button data-category="Accessories" class="category-tile flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]">
-               <i class="fa-solid fa-headphones text-2xl text-[#f04608]"></i>
-               <span class="font-bold">Accessories</span> 
-            </button>
-        </div>
+        <button
+          data-category="Accessories"
+          class="category-tile flex items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 text-left hover:border-[#f04608]"
+        >
+          <i class="fa-solid fa-headphones text-2xl text-[#f04608]"></i>
+          <span class="font-bold">Accessories</span>
+        </button>
+      </div>
     </section>
 
+    <section class="border-y border-gray-200 bt-gray-50 py-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="mb-5">
+          <h2 class="text-2xl font-black">Find a gadget</h2>
+          <p class="mt-1 text-sm text-gray-500">Search through available listings.</p>
+        </div>
 
-    
+        <form id="gadgetsSearchForm" class="grid gap-3 md:grid-colx-[1fr_220px_190px_auto]">
+
+            <div class="flex items-center rounded-md border border-gray-300 bg-white px-4">
+                <i class="fa-solid fa-magnifying-glass text-gray-400"></i>
+                <input
+                id="searchInput"
+                type="search"
+                placeholder="Search iPhone, Samsung, HP, PlayStation..."
+                class="w-full bg-transparent px-3 py-4 text-sm outline-none"
+                >
+            </div>
+
+            <select id="categoryFilter" class="rounded-md border-gray-300 bg-white px-4 py-4 text-sm outline-none">
+                <option value="all">All categories</option>
+                <option value="Phones">Phones</option>
+                <option value="Laptops">Laptops</option>
+                <option value="Tablets">Tablets</option>
+                <option value="Gaming">Gaming</option>
+                <option value="Accessories">Accessories</option>
+            </select>
 
 
+            <select id="sortFilter" class="rounded-md bg-[#f004608] px-7 py-4 text-sm outline-none">
+              <option value="featured">Featured</option>
+              <option value="low">Price: Low to high</option>
+              <option value="high">Price: High to low</option>  
+            </select>
+
+            <button type="submit" class="rounded-md bg-[#f04608] px-7 py-4 text-sm font-bold text-white hover:bg-orange-700">
+             Search 
+            </button>
+        </form>
+      </div>
+    </section>
+
+    <section id="products" class="mx-auto max-w-7xl px-5 py-14">
+
+      <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 class="text-2xl font-black">Avaailable gadgtes</h2>
+          <p id="resultCount" class="mt-2 text-sm text-gray-500">
+            Showing 15 products
+          </p>
+        </div>
+
+        <button id="resetFilters" class="text-sm font-semibold text-gray-500 hover:text-[#f04608]">
+          <i class="fa-solid fa-rotate-left mr-1"></i> Reset filters
+        </button>
+      </div>
+
+      <div class="mb-8 flex flex-wrap gap-2">
+
+        <button data-filter="all" class="filter-btn rounded-md border border-[#f04608] bg-[#f04608] px-5 py-2.5 text-sm font-semibold text-white">
+         All 
+        </button>
+
+        <button data-filter="Phones" class="filter-btn rounded-md border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Phones</button>
+        <button data-filter="Laptops" class="filter-btn rounded-md border border-gray-300px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Laptops</button>
+        <button data-filter="Tablets" class="filter-btn rounded-md border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Tablets</button>
+        <button data-filter="Gaming" class="filter-btn rounded-md border border-gray-300 px-5 py-2.5 text-sm font-semiboldtext-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Gaming</button>
+        <button data-filter="Acccessories" class="filter-btn rounded-md border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Accessories</button>
+      </div>
+
+      
+    </section>
   </body>
 </html>

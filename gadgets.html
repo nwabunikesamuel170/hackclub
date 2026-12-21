@@ -72,7 +72,7 @@
         class="mx-auto grid max-w-7xl items-center gap-8 px-5 py-12 md:grid-cols-2 md:py-16"
       >
         <div>
-          <h1 class="mt-4 text-9xl font-black leading-tight sm:text-5xl">
+          <h1 class="mt-4 text-4xl font-black leading-tight sm:text-5xl">
             Gadgets & Electronics
           </h1>
 
@@ -219,13 +219,31 @@
         </button>
 
         <button data-filter="Phones" class="filter-btn rounded-md border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Phones</button>
-        <button data-filter="Laptops" class="filter-btn rounded-md border border-gray-300px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Laptops</button>
-        <button data-filter="Tablets" class="filter-btn rounded-md border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Tablets</button>
-        <button data-filter="Gaming" class="filter-btn rounded-md border border-gray-300 px-5 py-2.5 text-sm font-semiboldtext-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Gaming</button>
+        <button data-filter="Laptops" class="filter-btn rounded-md border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Laptops</button>
+        <button data-filter="Tablets" class="filter-btn rounded-md border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Tablets</button>
+        <button data-filter="Gaming" class="filter-btn rounded-md border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Gaming</button>
         <button data-filter="Acccessories" class="filter-btn rounded-md border border-gray-300 px-5 py-2.5 text-sm font-semibold text-gray-600 hover:border-[#f04608] hover:text-[#f04608]">Accessories</button>
       </div>
 
-      
+      <div id="productGrid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+
+        <article class="product-card overflow-hidden rounded-lg border border-gray-200 bg-white" data-category="Phones" data-price="950000" data-name="Apple iPhone 15 pro Max">
+          <div class="relative h-56 overflow-hidden bg-gray-100">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXsmpNEGdYAdfigFF7rxzzjKEG5m1i5Oi5GhRoAe15Xw&s=10" alt="iPhone 15 Pro Max" class="h-full w-full oobject-cover">
+            <span class="absolute left-3 top-3 rounded bg-[#f04608] px-3 py-1 text-xs font-bold text-white">Featured</span>
+            <button class="favorite-btn abolute right-3 top-3 rounded-full bg-white p-2.5 text-gray-500 shadow-sm hover:text-red-500" aria-label="Add to favourites"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="p-4">
+            <p class="text-xs font-semibold text-[#f04608]">Smartphones</p>
+            <h3 class="mt-2 font-bold">Apple iPhone 15 Pro Max</h3>
+            <p class="mt-2 text-xs text-gray-500">256GB. Natural Titanium</p>
+            <div class="mt-5 flex items-center justify-between gap-2">
+              <span class="text-lg font-black">₦950,000</span>
+              <a href="login.html" class="rounded-md bg-[#f04608] px-4 py-2.5 text-xs font-bold text-white hover:bg-orange-700">View item</a>
+            </div>
+          </div>          
+        </article>
+      </div>
     </section>
   </body>
 </html>
